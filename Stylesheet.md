@@ -104,11 +104,7 @@ In this document you will see the recomendation of code writing about these topi
          # comment in multiple lines
          # another line
 
-* Each method should have a block of commented lines above it's definition:
-** Name of the method (written in common english language)
-** Explanation of the method (no more than one line)
-** Parameters taken (list of parameters for expected entry)
-** Return of the method (and expected type of return)
+* Each method should have a block of commented lines above it's definition: Name of the method (written in common english language), explanation of the method (no more than one line), parameters taken (list of parameters for expected entry), return of the method (and expected type of return)
 
          # name: method_example
          # explanation: this method returns an empty string
