@@ -1,3 +1,14 @@
+This is the stylesheet of Enem Amigo.
+
+In this document you will see the recomendation of code writing about these topics:
+* [Coding style](#coding-style)
+* [Comments](#comments)
+* [Naming](#naming)
+* [Collections](#collections)
+* [Strings](#strings)
+* [Hashes](#hashes)
+* [Keyword arguments and variables](#keyword-arguments-and-variables)
+
 ## Coding style
 * Use two space indent
 * Unused whitespaces cannot be left in any line
