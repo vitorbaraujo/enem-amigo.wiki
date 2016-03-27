@@ -1,1 +1,1 @@
-Welcome to the enem-amigo wiki!
+* [Project stylesheet](https://github.com/vitorbaraujo/enem-amigo/wiki/Stylesheet)
