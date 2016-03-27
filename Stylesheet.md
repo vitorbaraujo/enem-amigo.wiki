@@ -95,8 +95,67 @@ In this document you will see the recomendation of code writing about these topi
          variable.each { |person| puts person.name }
 
 ## Comments
+* Every comment should start with "#" and a space
+
+         # this is a comment
+
+* Comments with more than one line should start with "#" and a space in each line
+
+         # comment in multiple lines
+         # another line
+
+* Each method should have a block of commented lines above it's definition:
+** Name of the method (written in common english language)
+** Explanation of the method (no more than one line)
+** Parameters taken (list of parameters for expected entry)
+** Return of the method (and expected type of return)
+
+         # name: method_example
+         # explanation: this method returns an empty string
+         # name: string
+         # age: integer
+         # return: returns empty string
+         def method_example(name, age)
+             ...
+         end
 
 ## Naming
+* Variable and methods shpuld be written in 'snake case'
+
+         example_variable
+
+* Classes names should be written in 'camel case'
+
+         class ExampleClass
+
+* Constants should be written with 'screaming snake case'
+
+         CONSTANT_A = 10
+
+* Singleton methods should be written as self.method, not class_name.method
+
+         Wrong:
+           class A
+             def example_method
+               A.some_attribute = 10
+             end
+           end
+         Correct:
+           class A
+             def example_method
+               self.some_attribute = 10
+             end
+           end
+
+* Class variables (variables that start with @@) should be avoided
+* Public, protected and private methods should be idented with two spaces after their definition
+
+         class A
+           private
+             def example_method
+               ...
+             end
+         end
 
 ## Collections
 
