@@ -34,7 +34,7 @@ In this document you will see the recomendation of code writing about these topi
          def method(argument_one, argument_two)
          [a, b, c].each
 
-* Method arguments should always be written inside `(` and `(`
+* Method arguments should always be written inside `(` and `)`
 
          def another_method(argument_one, argument_two)
 
