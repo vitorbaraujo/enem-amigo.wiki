@@ -108,8 +108,9 @@ In this document you will see the recomendation of code writing about these topi
 
          # name: method_example
          # explanation: this method returns an empty string
-         # name: string
-         # age: integer
+         # parameters:
+         # - name: string
+         # - age: integer
          # return: returns empty string
          def method_example(name, age)
              ...
@@ -130,18 +131,18 @@ In this document you will see the recomendation of code writing about these topi
 
 * Singleton methods should be written as self.method, not class_name.method
 
-         Wrong:
-           class A
-             def example_method
-               A.some_attribute = 10
-             end
+         # wrong
+         class A
+           def example_method
+             A.some_attribute = 10
            end
-         Correct:
-           class A
-             def example_method
-               self.some_attribute = 10
-             end
+         end
+         # correct
+         class A
+           def example_method
+             self.some_attribute = 10
            end
+         end
 
 * Class variables (variables that start with @@) should be avoided
 * Public, protected and private methods should be idented with two spaces after their definition
