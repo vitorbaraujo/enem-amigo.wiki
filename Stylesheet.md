@@ -181,3 +181,10 @@ In this document you will see the recomendation of code writing about these topi
 
 
 ## Keyword arguments and Variables
+*In arguments, good names will be used.
+
+           For example, an argument "true" is not helpful. Instead, it will be used "argument: true".
+
+* Variable names will be fully written and separated by"_".
+
+           this_is_a_variable=that_receives_something
