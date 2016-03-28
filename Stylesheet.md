@@ -154,8 +154,18 @@ In this document you will see the recomendation of code writing about these topi
          end
 
 ## Collections
+* Literal array syntax should be written leaving one space after opening bracket and before closing bracket, like:
+
+         array_example = [ “text1”, “text2”, “text3” ]
+
+* Hash declarations should be written leaving one space after opening curly bracket and before closing curly bracket, and using symbols, instead of strings, like:
+
+         hash_example = { text1: 1, text2: 2, text3: 3 }
 
 ## Strings
+* Interpolation will be used instead of concatenation
+         “Welcome, user #{ user.name }”
+* Double-quote will be used to define strings
 
 ## Hashes
 
