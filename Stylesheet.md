@@ -171,5 +171,13 @@ In this document you will see the recomendation of code writing about these topi
 * Double-quote will be used to define strings
 
 ## Hashes
+*Use JSON style for Hash literals, like:
+   
+          hash_example = {
+                name: "Example",
+                biography: "A cool example in a hash",
+                number: 12345
+      }
+
 
 ## Keyword arguments and Variables
