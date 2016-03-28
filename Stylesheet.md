@@ -117,7 +117,7 @@ In this document you will see the recomendation of code writing about these topi
          end
 
 ## Naming
-* Variable and methods shpuld be written in 'snake case'
+* Variable and methods should be written in 'snake case'
 
          example_variable
 
