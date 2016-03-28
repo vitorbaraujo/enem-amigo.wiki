@@ -164,7 +164,9 @@ In this document you will see the recomendation of code writing about these topi
 
 ## Strings
 * Interpolation will be used instead of concatenation
+
          “Welcome, user #{ user.name }”
+
 * Double-quote will be used to define strings
 
 ## Hashes
