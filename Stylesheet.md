@@ -95,11 +95,11 @@ In this document you will see the recomendation of code writing about these topi
          variable.each { |person| puts person.name }
 
 ## Comments
-* Every comment should start with "#" and a space
+* Every comment should start with `#` and a space
 
          # this is a comment
 
-* Comments with more than one line should start with "#" and a space in each line
+* Comments with more than one line should start with `#` and a space in each line
 
          # comment in multiple lines
          # another line
@@ -144,7 +144,7 @@ In this document you will see the recomendation of code writing about these topi
            end
          end
 
-* Class variables (variables that start with @@) should be avoided
+* Class variables (variables that start with `@@`) should be avoided
 * Public, protected and private methods should be idented with two spaces after their definition
 
          class A
@@ -171,20 +171,19 @@ In this document you will see the recomendation of code writing about these topi
 * Double-quote will be used to define strings
 
 ## Hashes
-*Use JSON style for Hash literals, like:
+* Use JSON style for Hash literals, like:
    
           hash_example = {
-                name: "Example",
-                biography: "A cool example in a hash",
-                number: 12345
-      }
-
+            name: "Example",
+            biography: "A cool example in a hash",
+            number: 12345
+          }
 
 ## Keyword arguments and Variables
-*In arguments, good names will be used.
+* In arguments, good names will be used
 
            For example, an argument "true" is not helpful. Instead, it will be used "argument: true".
 
-* Variable names will be fully written and separated by"_".
+* Variable names will be fully written and separated by `_`
 
-           this_is_a_variable=that_receives_something
+           this_is_a_variable = that_receives_something
