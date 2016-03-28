@@ -1,15 +1,15 @@
 This is the stylesheet of Enem Amigo.
 
 In this document you will see the recomendation of code writing about these topics:
-* [Coding style](#coding-style)
-* [Comments](#comments)
-* [Naming](#naming)
-* [Collections](#collections)
-* [Strings](#strings)
-* [Hashes](#hashes)
-* [Keyword arguments and variables](#keyword-arguments-and-variables)
+* [1. Coding style](#1-coding-style)
+* [2. Comments](#2-comments)
+* [3. Naming](#3-naming)
+* [4. Collections](#4-collections)
+* [5. Strings](#5-strings)
+* [6. Hashes](#6-hashes)
+* [7. Keyword arguments and variables](#7-keyword-arguments-and-variables)
 
-## Coding style
+## 1. Coding style
 * Use two space indent
 * Unused whitespaces cannot be left in any line
 * Lines will have less than 80 characters
@@ -94,7 +94,7 @@ In this document you will see the recomendation of code writing about these topi
          # single-line block
          variable.each { |person| puts person.name }
 
-## Comments
+## 2. Comments
 * Every comment should start with `#` and a space
 
          # this is a comment
@@ -116,7 +116,7 @@ In this document you will see the recomendation of code writing about these topi
              ...
          end
 
-## Naming
+## 3. Naming
 * Variable and methods should be written in 'snake case'
 
          example_variable
@@ -154,7 +154,7 @@ In this document you will see the recomendation of code writing about these topi
              end
          end
 
-## Collections
+## 4. Collections
 * Literal array syntax should be written leaving one space after opening bracket and before closing bracket, like:
 
          array_example = [ “text1”, “text2”, “text3” ]
@@ -163,14 +163,14 @@ In this document you will see the recomendation of code writing about these topi
 
          hash_example = { text1: 1, text2: 2, text3: 3 }
 
-## Strings
+## 5. Strings
 * Interpolation will be used instead of concatenation
 
          “Welcome, user #{ user.name }”
 
 * Double-quote will be used to define strings
 
-## Hashes
+## 6. Hashes
 * Use JSON style for Hash literals, like:
    
           hash_example = {
@@ -179,7 +179,7 @@ In this document you will see the recomendation of code writing about these topi
             number: 12345
           }
 
-## Keyword arguments and Variables
+## 7. Keyword arguments and Variables
 * In arguments, good names will be used
 
            For example, an argument "true" is not helpful. Instead, it will be used "argument: true".
