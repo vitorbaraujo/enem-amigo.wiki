@@ -157,7 +157,7 @@ In this document you will see the recomendation of code writing about these topi
 ## 4. Collections
 * Literal array syntax should be written leaving one space after opening bracket and before closing bracket, like:
 
-         array_example = [ “text1”, “text2”, “text3” ]
+         battle.player_1_answers = ['.', '.', '.', '.', '.', '.', '.', '.', '.', '.']
 
 * Hash declarations should be written leaving one space after opening curly bracket and before closing curly bracket, and using symbols, instead of strings, like:
 
