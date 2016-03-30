@@ -16,6 +16,7 @@ Summary:
 | Name        | Line         | Type  | Receives |
 |:-------------:|:-------------:|:-------------:|:-------------:|
 |user_ratings|2|Array|User ratings of comments.|
+|content|3|Text|Content of comments.|
 
 ### Controller
 
