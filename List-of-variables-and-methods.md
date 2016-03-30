@@ -1,6 +1,7 @@
 Summary:
 
 * [1. Comment](#1-comment)
+* [2. Candidate](#2-candidate)
 
 ## 1. Comment
 ### Model
@@ -32,3 +33,18 @@ Summary:
 |destroy|  |String  |Destroy comment and gives a message. |
 |show|  |Comment    |Find and show comment.   |
 |comment_params|    | Hash   | Require params of comment. |
+
+* Variables
+
+| Name        | Line         | Type  | Receives |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+|comment|38|Comment|A comment.|
+
+## 2. Candidate
+### Model
+
+* Variables
+
+| Name        | Line         | Type  | Receives |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+|general_average|2|Decimal|General average of candidate.|
