@@ -166,7 +166,7 @@ In this document you will see the recomendation of code writing about these topi
 ## 5. Strings
 * Interpolation will be used instead of concatenation
 
-         “Welcome, user #{ user.name }”
+         flash[:danger] = "Não há questões cadastradas do ano de #{params[:year_exam]}."
 
 * Double-quote will be used to define strings
 
