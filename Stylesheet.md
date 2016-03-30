@@ -170,6 +170,8 @@ In this document you will see the recomendation of code writing about these topi
 
 * Double-quote will be used to define strings
 
+         flash[:danger] = "Você deve responder uma prova antes para obter seu resultado."
+
 ## 6. Hashes
 * Use JSON style for Hash literals, like:
    
