@@ -2,6 +2,7 @@ Summary:
 
 * [1. Comment](#1-comment)
 * [2. Candidate](#2-candidate)
+* [3. Topic](#3-topic)
 
 ## 1. Comment
 ### Model
@@ -48,3 +49,33 @@ Summary:
 | Name        | Line         | Type  | Receives |
 |:-------------:|:-------------:|:-------------:|:-------------:|
 |general_average|2|Decimal|General average of candidate.|
+
+## 3. Topic
+### Model
+
+* Variables
+
+| Name        | Line         | Type  | Receives |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+|name|2|Strings|Name of topic.|
+|question_id||Integer|ID of topic’s question.|
+|description|3|Text|Description of topic.|
+
+### Controller
+
+* Methods
+
+| Name        | Arguments         | Return Type  | Description |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+|new|  |Topic  |Initialize topic|
+|create|  |Topic |Create topic, in case of sucess gives a mesage. |
+|show|  |Topic  | Show topic. |
+|index|  |Topics  | List of all topics |
+|topic_params|  |Hash |Require params of topic |
+
+* Variables
+
+| Name        | Line         | Type  | Receives |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+|topic|10 | Topic | A topic.|
+|topics|27 |Topic | All topics.|
