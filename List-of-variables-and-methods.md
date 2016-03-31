@@ -9,7 +9,7 @@ This page contains the variables and methods of the project
 [2. Controllers](#2-controllers)
 
 * [2.1. Comment](#21-comment)
-* [2.3. Topic](#22-topic)
+* [2.2. Topic](#22-topic)
 
 [3. Helpers](#3-helpers)
 
