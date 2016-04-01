@@ -12,6 +12,7 @@ This page contains the variables and methods of the project
 * [1.9. Exam](#19-exam)
 * [1.10. Notification](#110-notification)
 * [1.11. Medal](#111-medal)
+* [1.12. User](#112-user)
 
 [2. Controllers](#2-controllers)
 
@@ -23,6 +24,7 @@ This page contains the variables and methods of the project
 * [2.6. Exams](#26-exams)
 * [2.7. Notification](#27-notification)
 * [2.8. Medal](#28-medal)
+* [2.9. User](#29-user)
 
 [3. Helpers](#3-helpers)
 
@@ -197,11 +199,51 @@ This page contains the variables and methods of the project
 
 | Name        | Arguments         | Return Type  | Description |
 |:-------------:|:-------------:|:-------------:|:-------------:|
-| instructions_work | ** | Boolean | Checks if returns valid class |
+| instructions_work | `**` | Boolean | Checks if returns valid class |
 | instructions_return_valid_class| Boolean, String | Add a Sring error if argument’s classes are incorrect | Checks if achieved_return and message_return are correct classes |
 | achived? | Object | Boolean | Evaluates (ruby) achieved instructions |
 | message | Object | String | Evaluates (ruby) messages from user |
 
+
+### 1.12. User
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| 
+| accepted_questions | 10 | Array | Right questions | empty |
+| tried_questions | 11 | Array | Tried questions | empty |
+| answered_exams | 12 | Array | All answered exams | empty |
+| exam_perfomance | 13 | Array | Perfomance in exams | empty |
+| profile_image | 14 | String | A link to the image | nil |
+| name | 24 | String | User's name | nil |
+| nickname | 25 | String | User's nickname | nil |
+| email | 26 | String | User's e-mail | nil |
+| password | 29 | String | Password | nil |
+| i | 37,48 | Integer | -- | nil |
+| q | 82 | Question | A question | nil |
+| result | 89 | Float | Questions right divided by all questions | nil |
+| perfomance | 94 | Float | Percentage of average perfomance | nil |
+| points | -- | Integer | Points from answering in the system | 0 |
+| level | -- | Integer | Level gained by having points | 0 |
+| role_admin | -- | Boolean | Checks if user is administrator | False |
+| battle_points | -- | Integer | Points from winning battles | 0 |
+| wins | -- | Integer | How many battles the user has won | 0 |
+
+* __Methods__
+
+| Name        | Arguments         | Return Type  | Description |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+| User.digest | String | String Password | Digest a String into a safe password |
+| count_questions_by_area | String | Integer | Returns the number of right questions per area |
+| find_position_in_rank | `**` | Integer | Find user’s position in ranking |
+| total_accepted_questions | `**` | Integer | Returns the number of questions the user has answered correctly |
+| data | `**` | Array | All questions by area |
+| sum_exam_perfomance | `**` | Integer  | Calculate user’s perfomance in exams |
+| progress | `**` | Float | Percentage of how many questions user has answered |
+| battles | `**` | Array | Sort all user’s battles |
+| average_perfomance | String | Float | Calculates average perfomance of user by how many questions he answered right divided by how many he tried and failed |
+| classification | String | String | Classifies user as begginer, intermediate or advanced |  
 
 ## 2. Controllers
 ### 2.1. Comment
@@ -407,6 +449,31 @@ __¹ if/else statement__
 | Name        | Arguments         | Return Type  | Description |
 |:-------------:|:-------------:|:-------------:|:-------------:|
 | index | `**` | Relation of Medals | Returns all medals a user does not have |
+
+### 2.9. User
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| 
+| home_page | 7 | Boolean | True | -- |
+| user | 8 | Object | A user | -- |
+| users | 53 | Object | All system users | -- |
+
+* __Methods__
+
+| Name        | Arguments         | Return Type  | Description |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+| new | `**` | User | Creates a User |
+| edit | `**` | User | Find a user |
+| destroy | `**` | String | Destroy user and gives a message |
+| show | `**` | User | Find a user and show it |
+| create | `**` | User | Creates a new user with specified params |
+| update | `**` | User | Changes info about user and returns User changed |
+| index | `**` | Users | A list of all Users in the system |
+| ranking | `**` | Users | A list of all users by ranking |
+| delete_profile_image | `**` | String | Deletes a profile image and gives message |
+| user_params | `**` | Hash | Gives a info hash about a user | 
 
 ## 3. Helpers
 
