@@ -37,8 +37,8 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
-| user_ratings | 2 | Text | User ratings of comments | |
-| content | 3 | Text | Content of comments | |
+| user_ratings | 2 | Text | User ratings of comments | `**` |
+| content | 3 | Text | Content of comments | `**` |
 
 ### 1.2. Candidate
 
@@ -46,7 +46,7 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
-| general_average | 2 | Decimal | General average of candidate | |
+| general_average | 2 | Decimal | General average of candidate | `**` |
 
 ### 1.3. Topic
 
@@ -54,9 +54,9 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
-| name | 2 | Strings | Name of topic | |
-| question_id |  | Integer | ID of topic’s question | |
-| description | 3 | Text | Description of topic | |
+| name | 2 | Strings | Name of topic | `**` |
+| question_id |  | Integer | ID of topic’s question | `**` |
+| description | 3 | Text | Description of topic | `**` |
 
 ### 1.4. Battle
 
@@ -177,7 +177,7 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
-| comment | 38 | Comment | A comment | |
+| comment | 38 | Comment | A comment | `**` |
 
 ### 2.2. Topic
 
@@ -195,8 +195,8 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
-| topic | 10 | Topic | A topic | |
-| topics | 27 |Topic | All topics | |
+| topic | 10 | Topic | A topic | `**` |
+| topics | 27 |Topic | All topics | `**` |
 
 
 ### 2.3. Battle
