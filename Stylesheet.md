@@ -190,7 +190,8 @@ In this document you will see the recomendation of code writing about these topi
 ## 6. Hashes
 * Use JSON style for Hash literals, like:
    
-           def method_missing method_name, *args
+           
+def method_missing method_name, *args
       method_name = method_name.to_s
       if method_name.slice! /_questions/
         cmp_hash = { "beginner" => lambda { |hit_rate| hit_rate >= 75.0 },
