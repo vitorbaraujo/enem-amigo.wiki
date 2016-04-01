@@ -27,18 +27,18 @@ This page contains the variables and methods of the project
 ## 1. Models
 ### 1.1. Comment
 
-* __Methods__
-
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
-| count_comment_rates | `**` | Integer | Count user ratings of comments |
-
 * __Variables__
 
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
 | user_ratings | 2 | Text | User ratings of comments | nil |
 | content | 3 | Text | Content of comments | nil |
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| count_comment_rates | `**` | Integer | Count user ratings of comments |
 
 ### 1.2. Candidate
 
@@ -111,6 +111,17 @@ This page contains the variables and methods of the project
 
 ### 1.7. Question
 
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| year | 6 | Int | Year of the question |  |
+| area | 7 | String | Field of the question |  |
+| number | 8 | Int | Question number |  |
+| enunciation | 9 | String | Year of the question |  |
+| alternatives | 10 | String | Question alternative |  |
+| ight_answer | 11 | Char | The right alternative as a letter|  |
+
 * __Methods__
 
 | Name | Arguments | Return type | Description |
@@ -123,18 +134,6 @@ This page contains the variables and methods of the project
 | method_missing | `**` | Number| Machine learning |
 | alternatives_count_valid? | `**` | Boolean | Counts the number of options |
 | check_alternatives_number | `**` | Number | Check alternative numbers |
-
-
-* __Variables__
-
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
-| year | 6 | Int | Year of the question |  |
-| area | 7 | String | Field of the question |  |
-| number | 8 | Int | Question number |  |
-| enunciation | 9 | String | Year of the question |  |
-| alternatives | 10 | String | Question alternative |  |
-| ight_answer | 11 | Char | The right alternative as a letter|  |
 
 ### 1.8. Alternative
 
@@ -160,6 +159,13 @@ This page contains the variables and methods of the project
 ## 2. Controllers
 ### 2.1. Comment
 
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| @comment | 7 | Object | A comment object | nil |
+| comment | 38 | Object | A comment | nil |
+
 * __Methods__
 
 | Name | Arguments | Return type | Description |
@@ -173,14 +179,14 @@ This page contains the variables and methods of the project
 | show | `**` | Comment | Find and show comment |
 | comment_params | `**` | Hash | Require params of comment |
 
+### 2.2. Topic
+
 * __Variables__
 
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
-| @comment | 7 | Object | A comment object | nil |
-| comment | 38 | Object | A comment | nil |
-
-### 2.2. Topic
+| @topic | 10 | Object | A topic object | nil |
+| @topics | 27 |Objects | All topics objects | nil |
 
 * __Methods__
 
@@ -192,32 +198,7 @@ This page contains the variables and methods of the project
 | index | `**` | Topics | List of all topics |
 | topic_params | `**` | Hash | Require params of topic |
 
-* __Variables__
-
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
-| @topic | 10 | Object | A topic object | nil |
-| @topics | 27 |Objects | All topics objects | nil |
-
-
 ### 2.3. Battle
-
-* __Methods__
-
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
-| new | `**` | Battle | Instantiate new Battle |
-| create | `**` | String | Create battle and respective questions |
-| show | `**` | Question | Show first question of the battle battle |
-| index | `**` | Relation of battles | Shows list of questions in the battle |
-| destroy | `**` | Boolean | Destroy a specific question |
-| ranking | `**` | Relation of users | List users ordered by wins and battle points |
-| answer | `**` | String or Question¹ | Search question and check if user answered it correctly |
-| finish | `**` | Number | Assigns answer of the battle to the player |
-| result | `**` | Array of answers | Process battle and show result |
-| generate_random_user | `**` | User | Generate random user for battle |
-
-__¹ if/else statement__
 
 * __Variables__
 
@@ -245,7 +226,33 @@ __¹ if/else statement__
 | @adversary_stats | 119 | Array | Points and time of player 2 | nil |
 | random_user | 133 | Object | Hash of people | nil |
 
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| new | `**` | Battle | Instantiate new Battle |
+| create | `**` | String | Create battle and respective questions |
+| show | `**` | Question | Show first question of the battle battle |
+| index | `**` | Relation of battles | Shows list of questions in the battle |
+| destroy | `**` | Boolean | Destroy a specific question |
+| ranking | `**` | Relation of users | List users ordered by wins and battle points |
+| answer | `**` | String or Question¹ | Search question and check if user answered it correctly |
+| finish | `**` | Number | Assigns answer of the battle to the player |
+| result | `**` | Array of answers | Process battle and show result |
+| generate_random_user | `**` | User | Generate random user for battle |
+
+__¹ if/else statement__
+
 ### 2.4. Post
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| @post | 7 | Object | A new post | nil |
+| @posts | 27 | Relation of objects | All posts created | nil |
+| user | 45 | Object | A user | nil |
+| post | 50 | Object | A single post | nil |
 
 * __Methods__
 
@@ -262,17 +269,27 @@ __¹ if/else statement__
 | destroy | `**` | Boolean | Destroys a post |
 | post_params | `**` | Hash | Requires parameters for Post |
 
+### 2.5. Question
+
 * __Variables__
 
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
-| @post | 7 | Object | A new post | nil |
-| @posts | 27 | Relation of objects | All posts created | nil |
-| user | 45 | Object | A user | nil |
-| post | 50 | Object | A single post | nil |
-
-
-### 2.5. Question
+| year | 9 | Int | Year of the question |  |
+| number | 9 | Int | Number of the question |  |
+| id | 13 | Int | Question ID |  |
+| sucess | 33 | String | Success message |  |
+| alternative | 39 | Array | Alternative |  |
+| points | 58 | Array | Scored points |  |
+| area | 68 | Relation of objects | Questions’ field|  |
+| questions_file| 97 | File | Question archive |  |
+| question | 129 | String | Question |  |
+| enunciation | 129 | String | Question text |  |
+| reference | 129 | String | Question reference |  |
+| image | 129 | File | Question image |  |
+| right_answer | 129 | Char | ight alternative for the question|  |
+| letter | 129 | Char | Letter for the question alternative |  |
+| description | 129 | String | Description of the question |  |
 
 * __Methods__
 
@@ -297,27 +314,13 @@ __¹ if/else statement__
 | next_question | `**` | Question | Summons the next question |
 | question_params | `**` | Question | Enables certain parameters to save questions |
 
+### 2.6. Exams
+
 * __Variables__
 
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
-| year | 9 | Int | Year of the question |  |
-| number | 9 | Int | Number of the question |  |
-| id | 13 | Int | Question ID |  |
-| sucess | 33 | String | Success message |  |
-| alternative | 39 | Array | Alternative |  |
-| points | 58 | Array | Scored points |  |
-| area | 68 | Relation of objects | Questions’ field|  |
-| questions_file| 97 | File | Question archive |  |
-| question | 129 | String | Question |  |
-| enunciation | 129 | String | Question text |  |
-| reference | 129 | String | Question reference |  |
-| image | 129 | File | Question image |  |
-| right_answer | 129 | Char | ight alternative for the question|  |
-| letter | 129 | Char | Letter for the question alternative |  |
-| description | 129 | String | Description of the question |  |
-
-### 2.6. Exams
+| questions | 14 | String | Receives a question array |  |
 
 * __Methods__
 
@@ -328,13 +331,6 @@ __¹ if/else statement__
 | answer_exam | `**` | Shows exam’s answer | Redirects to a page to answer an exam |
 | exam_result | `**` | Exam result | Redirects to a page with the result of an exam |
 | cancel_exam | `**` | Nullifies an exam | Redirects to a page for exam nullification |
-
-* __Variables__
-
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
-| questions | 14 | String | Receives a question array |  |
-
 
 ## 3. Helpers
 
