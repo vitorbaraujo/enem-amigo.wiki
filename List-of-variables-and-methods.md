@@ -178,7 +178,7 @@ This page contains the variables and methods of the project
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
 | @comment | 7 | Object | A comment object | nil |
-| comment | 38 | Comment | A comment | nil |
+| comment | 38 | Object | A comment | nil |
 
 ### 2.2. Topic
 
