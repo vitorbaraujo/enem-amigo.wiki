@@ -163,11 +163,11 @@ In this document you will see the recomendation of code writing about these topi
 ## 4. Collections
 * Literal array syntax should be written leaving one space after opening bracket and before closing bracket, like:
 
-         battle.player_1_answers = ['.', '.', '.', '.', '.', '.', '.', '.', '.', '.']
+         battle.player_1_answers = [ '.', '.', '.', '.', '.', '.', '.', '.', '.', '.' ]
 
 * Hash declarations should be written leaving one space after opening curly bracket and before closing curly bracket, and using symbols, instead of strings, like:
 
-         hash_example = { text1: 1, text2: 2, text3: 3 }
+         post :create, user: { nickname: 'newuser', name: 'New User', email: 'newuser@email.com', password: '12345678', password_confirmation: '12345678' }
 
 ## 5. Strings
 * Interpolation will be used instead of concatenation
