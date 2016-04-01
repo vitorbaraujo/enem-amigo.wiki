@@ -121,53 +121,55 @@ In this document you will see the recomendation of code writing about these topi
 
 * Each method should have a block of commented lines above it's definition: Name of the method (written in common english language), explanation of the method (no more than one line), parameters taken (list of parameters for expected entry), return of the method (and expected type of return)
 
-         # name: method_example
-         # explanation: this method returns an empty string
+         # name: cancel_exam
+         # explanation: this method destroys an exam
          # parameters:
-         # - name: string
-         # - age: integer
-         # return: returns empty string
-         def method_example(name, age)
-             ...
-         end
+         # -none
+         # return: redirection to homepage
+         # def cancel_exam
+         #   exam = Exam.find(params[:exam_id])
+         #   exam.destroy
+         #   redirect_to root_path
+         # end
+
 
 ## 3. Naming
 * Variable and methods should be written in 'snake case'
 
-         example_variable
+         auxiliar_exam = push_questions_auxiliar(questions)
 
 * Classes names should be written in 'camel case'
 
-         class ExampleClass
+         class ExamsController
 
 * Constants should be written with 'screaming snake case'
 
-         CONSTANT_A = 10
+         ALTERNATIVES_COUNT = 5
 
 * Singleton methods should be written as self.method, not class_name.method
 
          # wrong
-         class A
-           def example_method
-             A.some_attribute = 10
-           end
+         class Battle < ActiveRecord::Base
+             def all_played?
+                Battle.player_1_start and Battle.player_2_start
+             end         
          end
          # correct
-         class A
-           def example_method
-             self.some_attribute = 10
+         class Battle < ActiveRecord::Base
+           def all_played?
+             self.player_1_start && self.player_2_start
            end
          end
 
 * Class variables (variables that start with `@@`) should be avoided
 * Public, protected and private methods should be idented with two spaces after their definition
+        
+    private
 
-         class A
-           private
-             def example_method
-               ...
-             end
-         end
+      def comment_params
+        params.require(:comment).permit(:content)
+      end
+
 
 ## 4. Collections
 * Literal array syntax should be written leaving one space after opening bracket and before closing bracket, like:
