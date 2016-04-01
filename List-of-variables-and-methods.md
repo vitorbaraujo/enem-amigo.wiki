@@ -105,6 +105,20 @@ This page contains the variables and methods of the project
 | reference | -- | String | Reference of the question | nil |
 
 
+### 1.7. Question
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| hit_rate| `**`| Number | The percentage of people who aced the questions |
+| next_question | `**` | Question | Summons the next question|
+| users_hit_rate | `**` | Number | Percentage of aces from people of ENEMAMIGO |
+| update | `**` | Comment | Update attributes of comment that user wants to edit, in case of sucess gives a message otherwise returns to edit of comment and post |
+| rate_comment | `**` | Comment | Rate comment, in case of sucess save comment otherwise reload page |
+| destroy | `**` | String | Destroy comment and gives a message |
+| show | `**` | Comment | Find and show comment |
+| comment_params | `**` | Hash | Require params of comment |
 ## 2. Controllers
 ### 2.1. Comment
 
