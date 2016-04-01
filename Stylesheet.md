@@ -190,11 +190,14 @@ In this document you will see the recomendation of code writing about these topi
 ## 6. Hashes
 * Use JSON style for Hash literals, like:
    
-          hash_example = {
-            name: "Example",
-            biography: "A cool example in a hash",
-            number: 12345
-          }
+           def method_missing method_name, *args
+      method_name = method_name.to_s
+      if method_name.slice! /_questions/
+        cmp_hash = { "beginner" => lambda { |hit_rate| hit_rate >= 75.0 },
+                     "intermediate" => lambda { |hit_rate| hit_rate >= 30.0 && hit_rate < 75.0 },
+                     "advanced" => lambda { |hit_rate| hit_rate < 30.0 } }
+        questions = Question.where area: args.first
+        questions.select { |q| cmp_hash[method_name].call q.total_hit_rate }
 
 ## 7. Keyword arguments and Variables
 * In arguments, good names will be used
@@ -203,7 +206,7 @@ In this document you will see the recomendation of code writing about these topi
 
 * Variable names will be fully written and separated by `_`
 
-           this_is_a_variable = that_receives_something
+           file_content = uploaded_file.read
 
 ## 8. References
 
