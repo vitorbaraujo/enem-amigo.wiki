@@ -164,13 +164,13 @@ This page contains the variables and methods of the project
 
 | Name | Arguments | Return type | Description |
 | ---- | :-------: | ---- | ----------- |
-| new | `**` | Comment | Initialize comment |
-| create | `**` | Comment | Create comment, ensure id of current user and relate post, topic and comment created |
-| edit | `**` | Comment | Find comment that user wants to edit |
-| update | `**` | Comment | Update attributes of comment that user wants to edit, in case of sucess gives a message otherwise returns to edit of comment and post |
-| rate_comment | `**` | Comment | Rate comment, in case of sucess save comment otherwise reload page |
+| new | `**` | Object | Initialize comment |
+| create | `**` | Object | Create comment, ensure id of current user and relate post, topic and comment created |
+| edit | `**` | Object | Find comment that user wants to edit |
+| update | `**` | Object | Update attributes of comment that user wants to edit, in case of sucess gives a message otherwise returns to edit of comment and post |
+| rate_comment | `**` | Object | Rate comment, in case of sucess save comment otherwise reload page |
 | destroy | `**` | String | Destroy comment and gives a message |
-| show | `**` | Comment | Find and show comment |
+| show | `**` | Object | Find and show comment |
 | comment_params | `**` | Hash | Require params of comment |
 
 * __Variables__
@@ -178,7 +178,7 @@ This page contains the variables and methods of the project
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
 | @comment | 7 | Object | A comment object | nil |
-| comment | 38 | Comment | A comment | nil |
+| comment | 38 | Object | A comment object | nil |
 
 ### 2.2. Topic
 
@@ -186,10 +186,10 @@ This page contains the variables and methods of the project
 
 | Name | Arguments | Return type | Description |
 | ---- | :-------: | ---- | ----------- |
-| new | `**` | Topic | Initialize topic |
-| create | `**` | Topic | Create topic, in case of sucess gives a mesage |
-| show | `**` | Topic | Show topic |
-| index | `**` | Topics | List of all topics |
+| new | `**` | Object | Initialize topic |
+| create | `**` | Object | Create topic, in case of sucess gives a mesage |
+| show | `**` | Object | Show topic |
+| index | `**` | Objects | List of all topics |
 | topic_params | `**` | Hash | Require params of topic |
 
 * __Variables__
