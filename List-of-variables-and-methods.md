@@ -22,6 +22,17 @@ This page contains the variables and methods of the project
 
 [3. Helpers](#3-helpers)
 
+* [3.1. Application](#31-application)
+* [3.2. Battles](#32-battles)
+* [3.3. Exams](#33-exams)
+* [3.4. Form](#34-form)
+* [3.5. Medals](#35-medals)
+* [3.6. Notifications](#36-notifications)
+* [3.7. Posts](#37-posts)
+* [3.8. Questions](#38-questions)
+* [3.9. Sessions](#39-sessions)
+* [3.10. Users](#310-users)
+
 [4. Observations](#4-observations)
 
 ## 1. Models
@@ -333,6 +344,102 @@ __¹ if/else statement__
 | cancel_exam | `**` | Nullifies an exam | Redirects to a page for exam nullification |
 
 ## 3. Helpers
+
+### 3.1. Application
+
+
+
+### 3.2. Battles
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| current_user | 22 | User | Current user | nil |
+| battle | 26 | Battle | A Battle to process result | nil |
+| player_1 | 29 | User | User corresponding to player 1 | nil |
+| player_2 | 30 | User | User corresponding to player 2 | nil |
+| player_1_comparison | 78 | Array | Array of answers check of player 1 | nil |
+| player_2_comparison | 79 | Array | Array of answers check of player 1 | nil |
+| @player_1_points | 83 | Integer | Points of player 1 | nil |
+| @player_2_points | 84 | Integer | Points of player 2 | nil |
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| player_started? | battle: object | Boolean | Checks if player has started the battle |
+| start_battle | battle: object | Battle | Starts battle |
+| is_player_1? | battle: object | Boolean | Checks if player 1 is playing |
+| process_result | `**` | Battle | Process result of a battle |
+| verify_participation | `**` | String | Checks if the player already participated the battle |
+| verify_all_played | `**` | String | Checks if the battle has been finished |
+| verify_current_user_played | `**` | String | Checks who participated the battle |
+| count_questions | `**` | Integer | Counts number of right answers of players 1 and 2 |
+| process_time | battle: object | Battle | Process time of a battle |
+| question_number | battle: object | Integer | Finds number of a question |
+
+### 3.3. Exams
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| question | 5 | Question | A single question | nil |
+| @math_questions | 16 | Question | Array of questions | nil |
+| @humans_questions | 17 | Question | Array of questions | nil |
+| @language_questions | 18 | Question | Array of questions | nil |
+| @nature_questions | 19 | Question | Array of questions | nil |
+| auxiliar_exam | 21 | Exam | Array of questions | nil |
+| @exam | 30 | Exam | Single exam | nil |
+| single_question | 35 | Question | Single exam | nil |
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| fill_user_answers | exam: object | Exam | Check user answers in an exam |
+| push_questions_auxiliar | questions: relation of objects | Relation of questions | Take questions for an exam |
+| push_questions | auxiliar_exam: object | Exam | Insert questions in an exam and returns it |
+
+### 3.4. Form
+
+
+
+### 3.5. Medals
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| missing_medals | 6 | Array | Medals of user | nil |
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| check_medals | `**` | Array | Check medals of user |
+| achieved | medal: object | Boolean | Checks if user has achieved a medal |
+| message | medal: object | String | Return instruction for a single medal |
+
+### 3.6. Notifications
+
+
+
+### 3.7. Posts
+
+
+
+### 3.8. Questions
+
+
+
+### 3.9. Sessions
+
+
+
+### 3.10. Users
+
 
 
 
