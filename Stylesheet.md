@@ -8,6 +8,7 @@ In this document you will see the recomendation of code writing about these topi
 * [5. Strings](#5-strings)
 * [6. Hashes](#6-hashes)
 * [7. Keyword arguments and variables](#7-keyword-arguments-and-variables)
+* [8. References](#8-references)
 
 ## 1. Coding style
 * Use two space indent
@@ -82,6 +83,14 @@ In this document you will see the recomendation of code writing about these topi
 * Ternary operators will not be used
 * Use `&&` and `||` instead of `and` and `or`. Also, use `!` instead of `not`
 * `Unless` conditional will not be used
+* Every `if` conditional should have an `else` statement. If the `else` statement does not do anything, there must be a comment telling that there is nothing to do in that `else` statement
+
+         if i == 1
+           check_permission = true
+         else
+           # nothing to do
+         end
+
 * Parentheses will not be used in `if` or `else` conditionals, unless the situation demands the use of `&&` or `||`. In that case, parentheses will be used
 
          # parentheses not used
@@ -195,3 +204,8 @@ In this document you will see the recomendation of code writing about these topi
 * Variable names will be fully written and separated by `_`
 
            this_is_a_variable = that_receives_something
+
+## 8. References
+
+* __https://github.com/styleguide/ruby__
+* __https://github.com/marceloabk/tecProgRunner/wiki/Style-Sheet__
