@@ -11,6 +11,7 @@ This page contains the variables and methods of the project
 * [1.8. Alternative](#18-alternative)
 * [1.9. Exam](#19-exam)
 * [1.10. Notification](#110-notification)
+* [1.11. Medal](#111-medal)
 
 [2. Controllers](#2-controllers)
 
@@ -21,6 +22,7 @@ This page contains the variables and methods of the project
 * [2.5. Question](#25-question)
 * [2.6. Exams](#26-exams)
 * [2.7. Notification](#27-notification)
+* [2.8. Medal](#28-medal)
 
 [3. Helpers](#3-helpers)
 
@@ -178,6 +180,28 @@ This page contains the variables and methods of the project
 | visualized | -- | Boolean | A boolean to check if a notification is read | nil |
 | link | -- | String | Notification’s link | nil |
 | sender | -- | String | Sender of the notification | nil |
+
+### 1.11. Medal
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| 
+| achieved_instructions | 5 | Array | Instructions | empty |
+| message_instructions | 6 | Array | Instructions | empty |
+| name | 8 | String | A medal’s name | nil |
+| description | 9 | Text | A medal’s description | nil |
+| image | 10 | String | A medal’s image | nil |
+
+* __Methods__
+
+| Name        | Arguments         | Return Type  | Description |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+| instructions_work | ** | Boolean | Checks if returns valid class |
+| instructions_return_valid_class| Boolean, String | Add a Sring error if argument’s classes are incorrect | Checks if achieved_return and message_return are correct classes |
+| achived? | Object | Boolean | Evaluates (ruby) achieved instructions |
+| message | Object | String | Evaluates (ruby) messages from user |
+
 
 ## 2. Controllers
 ### 2.1. Comment
@@ -370,6 +394,19 @@ __¹ if/else statement__
 | Index | `**` | Relation of Notifications | Returns a user’s notifications |
 | Read | `**` | Updates attributes | Updates unread notifications after user reads them |
 
+### 2.8. Medal
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| 
+| missing_medals | 7 | Object | Medals a user doesn’t have | -- |
+
+* __Methods__
+
+| Name        | Arguments         | Return Type  | Description |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+| index | `**` | Relation of Medals | Returns all medals a user does not have |
 
 ## 3. Helpers
 
