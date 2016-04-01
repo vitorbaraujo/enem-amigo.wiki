@@ -15,60 +15,67 @@ In this document you will see the recomendation of code writing about these topi
 * Lines will have less than 80 characters
 * Files will be ended with a blank line
 
-         class ExampleClass
-           ...
+         class Text < ActiveRecord::Base
+           belongs_to :question
+           serialize :paragraphs, Array
          end
          # blank line  
 
 * There should be spaces around operators, semicolons, colons, `=`, `{`, `?` and `}`
 
-         variable = element_one - element_two
-         variable_one, variable_two = number_one, number_two
-         { |iterator| do_something }
-         some_variable.include? (some_other_variable)
+         @missing_medals = @medals - current_user.medals
+         @answers.map { |x, y| x.right_answer == y }
+         if !current_user.accepted_questions.include? (q.id)
+         before_action :verify_user_permission, only: [:destroy, :edit]
 
 
 * There should be no spaces after `!`, `(`, `)`, `[`, `]`
 
-         !boolean_variable
-         def method(argument_one, argument_two)
+         !current_user.nil?
+         def battle_answer_notification(battle, answer)
          [a, b, c].each
 
 * Method arguments should always be written inside `(` and `)`
 
-         def another_method(argument_one, argument_two)
+         def battle_answer_notification(battle, answer)
 
 * There should be a blank line between two methods
 
-         def first_method(argument_one)
+         def new_battle_notification(battle)
            ...
          end
          
-         def second_method(argument_one, argument_two)
+         def first_notification
            ...
          end
 
 * There should be no spaces between the method name and the arguments parentheses
 
          # bad
-         def some_method (argument_collection)
+         def achieved (medal)
          
          # good
-         def some_method(argument_collection)
+         def achieved(medal)
 
 * In methods, `return` will be used
 
-         def some_method
-           return "some text"
+         # will not be used
+         def logged_in?
+           !current_user.nil?
+         end
+
+         # will be used
+         def logged_in?
+           return !current_user.nil?
          end
 
 * The operator `||=` will be used to initialize variables
 
-         username ||= "Joaozinho"
+         @current_user ||= User.find_by(id: session[:user_id])
 
 * If there is a method with no arguments, the method should not have parentheses
 
-         def method_with_no_arguments
+         def log_out
 
 * `For` loop should not be used, unless there is a good reason to do so
 * `Then` will not be used in `if` or `unless`
@@ -78,21 +85,20 @@ In this document you will see the recomendation of code writing about these topi
 * Parentheses will not be used in `if` or `else` conditionals, unless the situation demands the use of `&&` or `||`. In that case, parentheses will be used
 
          # parentheses not used
-         if i == 1
+         if @battle.save
          
          # parentheses used
-         if(i == 1 && j == 2)
+         if(user && user.authenticate(params[:session][:password]))
 
 * In single-line blocks, `{ ... }` will be used instead of `do ... end`
 
          # multiple-line block
-         variable.each do |person|
-           puts person.name
-           puts person.age
+         @notifications.each do |notification|
+           notification.update_attribute(:visualized, true)
          end
          
          # single-line block
-         variable.each { |person| puts person.name }
+         @answers.map { |x, y| x.right_answer == y }
 
 ## 2. Comments
 * Every comment should start with `#` and a space
