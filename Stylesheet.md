@@ -193,22 +193,23 @@ In this document you will see the recomendation of code writing about these topi
 * Use JSON style for Hash literals, like:
    
            
-def method_missing method_name, *args
-
-      method_name = method_name.to_s
-      if method_name.slice! /_questions/
-        cmp_hash = { "beginner" => lambda { |hit_rate| hit_rate >= 75.0 },
-                     "intermediate" => lambda { |hit_rate| hit_rate >= 30.0 && hit_rate < 75.0 },
-                     "advanced" => lambda { |hit_rate| hit_rate < 30.0 } }
+         def method_missing method_name, *args
+           method_name = method_name.to_s
+           if method_name.slice! /_questions/
+           cmp_hash = { "beginner" => lambda { |hit_rate| hit_rate >= 75.0 },
+                        "intermediate" => lambda { |hit_rate| hit_rate >= 30.0 && hit_rate < 75.0 },
+                        "advanced" => lambda { |hit_rate| hit_rate < 30.0 }
+                      }
+         end
         
 ## 7. Keyword arguments and Variables
 * In arguments, good names will be used
 
-           For example, an argument "true" is not helpful. Instead, it will be used "argument: true".
+         For example, an argument "true" is not helpful. Instead, it will be used "argument: true".
 
 * Variable names will be fully written and separated by `_`
 
-           file_content = uploaded_file.read
+         file_content = uploaded_file.read
 
 ## 8. References
 
