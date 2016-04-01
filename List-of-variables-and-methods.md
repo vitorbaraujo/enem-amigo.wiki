@@ -10,6 +10,7 @@ This page contains the variables and methods of the project
 * [1.7. Question](#17-question)
 * [1.8. Alternative](#18-alternative)
 * [1.9. Exam](#19-exam)
+* [1.10. Notification](#110-notification)
 
 [2. Controllers](#2-controllers)
 
@@ -19,6 +20,7 @@ This page contains the variables and methods of the project
 * [2.4. Post](#24-post)
 * [2.5. Question](#25-question)
 * [2.6. Exams](#26-exams)
+* [2.7. Notification](#27-notification)
 
 [3. Helpers](#3-helpers)
 
@@ -166,6 +168,16 @@ This page contains the variables and methods of the project
 | etter | 4 | Array de Char | The right answers of the exam |  |
 | description | 5 | Array de Char | The user’s answer |  |
 
+### 1.10. Notification
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value | 
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| message | 5 | String | A message to user | nil |
+| visualized | -- | Boolean | A boolean to check if a notification is read | nil |
+| link | -- | String | Notification’s link | nil |
+| sender | -- | String | Sender of the notification | nil |
 
 ## 2. Controllers
 ### 2.1. Comment
@@ -342,6 +354,22 @@ __¹ if/else statement__
 | answer_exam | `**` | Shows exam’s answer | Redirects to a page to answer an exam |
 | exam_result | `**` | Exam result | Redirects to a page with the result of an exam |
 | cancel_exam | `**` | Nullifies an exam | Redirects to a page for exam nullification |
+
+### 2.7. Notification
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| notifications | 4 | Object | A user’s notifications and unread notifications | -- |
+
+* __Methods__
+
+| Name        | Arguments         | Return Type  | Description |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+| Index | `**` | Relation of Notifications | Returns a user’s notifications |
+| Read | `**` | Updates attributes | Updates unread notifications after user reads them |
+
 
 ## 3. Helpers
 
