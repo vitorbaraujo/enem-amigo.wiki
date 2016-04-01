@@ -428,7 +428,18 @@ __¹ if/else statement__
 
 ### 3.7. Posts
 
+* __Variables__
 
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| @post | 4 | Post | A new post | Nil |
+
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| new_post | `**` | post | Creates a new post |
 
 ### 3.8. Questions
 
@@ -436,12 +447,45 @@ __¹ if/else statement__
 
 ### 3.9. Sessions
 
+* __Variables__
 
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| session[:user_id] | 4 | Int | Current user’s ID | Nil |
+| @current_user | 8 | Nil | Nil | Nil |
+| user | 29 | User | User | Nil |
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| log_in| user: Object| Session | Logs the user in the page |
+| current_user | `**` | User | Returns the current user |
+| logged_in? | `**` | Boolean | Verifies if the user is logged in |
+| log_out | `**` | Nil | Logs the user out the page |
+| authenticate_user | `**` | Page | User validation|
+| uthenticate_admin | `**` | Page| Admin validation |
+| verify_user_permission | `**` | Page | Verifies the user’s permission |
+| check_alternatives_number | `**` | Page | Redirects the user to the last page visited |
 
 ### 3.10. Users
 
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| ranking | 4 | Users | Current user’s ranking | Nil |
+| @top10 | 5 | Users | Top 10 users | Nil |
+| @user_level | 10 | Int | User’s level | Nil |
 
 
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| top10| user: Object| Session | Displays the 10 users in the ranking |
+| find_level | user_points: int | Int | Returns the current user’s level |
+| update_user_leve | `**` | Int | Updates the user level |
 
 ## 4. Observations
 
