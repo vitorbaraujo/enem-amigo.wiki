@@ -6,8 +6,10 @@ This page contains the variables and methods of the project
 * [1.3. Topic](#13-topic)
 * [1.4. Battle](#14-battle)
 * [1.5. Post](#15-post)
-* [1.6. Text](#16-text)
-
+* [1.6. Text](#16-text) 
+* [1.7. Question](#17-question)
+* [1.8. Alternative](#18-alternative)
+* [1.9. Exam](#19-exam)
 
 [2. Controllers](#2-controllers)
 
@@ -15,6 +17,8 @@ This page contains the variables and methods of the project
 * [2.2. Topic](#22-topic)
 * [2.3. Battle](#23-battle)
 * [2.4. Post](#24-post)
+* [2.5. Question](#25-question)
+* [2.6. Exams](#26-exams)
 
 [3. Helpers](#3-helpers)
 
@@ -281,15 +285,55 @@ __¹ if/else statement__
 | update | `**` | Question | Enables the update of a question |
 | show | `**` | Question | Displays a question |
 | answer | `**` | Question | Displays the page of the question answer |
-| catergory | `**` | Question | Displays the list of all questions |
-| New | `**` | Question | Displays a new question|
-| create | `**` | Question | Creates a new question |
-| destroy | `**` | Question |Deletes a question |
-| edit | `**` | Question | Question edition made by an admin |
-| update | `**` | Question | Enables the update of a question |
-| show | `**` | Question | Displays a question |
-| answer | `**` | Question | Displays the page of the question answer |
-| answer | `**` | Question | Displays the page of the question answer |
+| category | `**` | Question | Lists the questions’ categories |
+| nature | `**` | Question | Lists nature-related question|
+| humans | `**` | Question | Lists human-related questions |
+| languages | `**` | Question | Lists language-related questions |
+| math | `**` | Question | Lists math-related questions |
+| recommened | `**` | Question | Lists the recommended questions |
+| upload_questions | `**` | Question | Enables the upload of questions |
+| upload_candidates_data | `**` | Question |Enables the upload of candidate date|
+| next_question | `**` | Question | Summons the next question |
+| question_params | `**` | Question | Enables certain parameters to save questions |
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| year | 9 | Int | Year of the question |  |
+| number | 9 | Int | Number of the question |  |
+| id | 13 | Int | Question ID |  |
+| sucess | 33 | String | Success message |  |
+| alternative | 39 | Array | Alternative |  |
+| points | 58 | Array | Scored points |  |
+| area | 68 | Relation of objects | Questions’ field|  |
+| questions_file| 97 | File | Question archive |  |
+| question | 129 | String | Question |  |
+| enunciation | 129 | String | Question text |  |
+| reference | 129 | String | Question reference |  |
+| image | 129 | File | Question image |  |
+| right_answer | 129 | Char | ight alternative for the question|  |
+| letter | 129 | Char | Letter for the question alternative |  |
+| description | 129 | String | Description of the question |  |
+
+### 2.6. Exams
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| select_exam | `**` | Selects an exam | Redirects to a page for the selection of an exam |
+| exams_statistics | `**` | Shows an exam’s statistics | Redirects to a page containing an exam’s statistics|
+| answer_exam | `**` | Shows exam’s answer | Redirects to a page to answer an exam |
+| exam_result | `**` | Exam result | Redirects to a page with the result of an exam |
+| cancel_exam | `**` | Nullifies an exam | Redirects to a page for exam nullification |
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| questions | 14 | String | Receives a question array |  |
+
 
 ## 3. Helpers
 
