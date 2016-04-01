@@ -4,12 +4,17 @@ This page contains the variables and methods of the project
 * [1.1. Comment](#11-comment)
 * [1.2. Candidate](#12-candidate)
 * [1.3. Topic](#13-topic)
+* [1.4. Battle](#14-battle)
+* [1.5. Post](#15-post)
+* [1.6. Text](#16-text)
 
 
 [2. Controllers](#2-controllers)
 
 * [2.1. Comment](#21-comment)
 * [2.2. Topic](#22-topic)
+* [2.3. Battle](#23-battle)
+* [2.4. Post](#24-post)
 
 [3. Helpers](#3-helpers)
 
@@ -48,6 +53,56 @@ This page contains the variables and methods of the project
 | name | 2 | Strings | Name of topic | |
 | question_id |  | Integer | ID of topic’s question | |
 | description | 3 | Text | Description of topic | |
+
+### 1.4. Battle
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| questions | 15 | Relation of objects | 10 random questions if category is not set. Otherwise, receives 10 questions from that category | empty |
+| category | 15 | String | Category of the battle | nil |
+| player_1_start | 19 | Boolean | Confirmation that player 1 started the battle | false |
+| player_2_start | 19 | Boolean | Confirmation that player 2 started the battle | false |
+| processed | -- | Boolean | True if battle if processed. Otherwise, receives false | false |
+| player_1_answers | -- | Array of characters | Letters of answered questions by player 1 | empty |
+| player_2_answers | -- | Array of characters | Letters of answered questions by player 2 | empty |
+| player_1_time | -- | Time | Time of the battle after player 1 finishes it | nil |
+| player_2_time | -- | Time | Time of the battle after player 2 finishes it | nil |
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| generate_questions | `**` | Relation of questions | Creates set of questions for a single battle |
+| all_played? | `**` | Boolean | Checks if both players have played the battle |
+
+### 1.5. Post
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| user_ratings | 6 | Array | IDs of people who rated the post | empty |
+| content | 7 | String | Content of the topic | nil |
+
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| count_post_rates | `**` | Integer | Counts how many people have rated the post |
+
+
+### 1.6. Text
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| paragraphs | 3 | Array of strings | Paragraphs of a text | empty |
+| title | -- | String | Title of the question | nil |
+| reference | -- | String | Reference of the question | nil |
 
 
 ## 2. Controllers
@@ -92,8 +147,81 @@ This page contains the variables and methods of the project
 | topics | 27 |Topic | All topics | |
 
 
+### 2.3. Battle
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| new | `**` | Battle | Instantiate new Battle |
+| create | `**` | String | Create battle and respective questions |
+| show | `**` | Question | Show first question of the battle battle |
+| index | `**` | Relation of battles | Shows list of questions in the battle |
+| destroy | `**` | Boolean | Destroy a specific question |
+| ranking | `**` | Relation of users | List users ordered by wins and battle points |
+| answer | `**` | String or Question¹ | Search question and check if user answered it correctly |
+| finish | `**` | Number | Assigns answer of the battle to the player |
+| result | `**` | Array of answers | Process battle and show result |
+| generate_random_user | `**` | User | Generate random user for battle |
+
+__¹ if/else statement__
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| @battle | 11 | Object | Battle object | nil |
+| @question | 34 | Object | Question object | nil |
+| @pending_battles | 38 | Array | Pending user battles | nil |
+| @waiting_battles | 39 | Array | Waiting user battles | nil |
+| @finished_battles | 40 | Array | Finished user battles | nil |
+| @battles | 41 | Array | Battles of a specific user | nil |
+| @users | 61 | Relation of objects | List of users ordered by wins and battle points | Empty |
+| battle | 65 | Object | A battle object | nil |
+| question_position | 67 | Integer | Position of question in array of questions | nil |
+| question | 69 | Array | Certain question | nil |
+| @answer_letter | 70 | Char | Letter answered by player in a question | nil |
+| @correct_answer | 75 | Boolean | True if players answered correctly. Otherwise, false | nil |
+| player_answers | 97 | Array | Depending on who is playing, receives answers for player 1 or 2 | nil |
+| @answers | 98 | Array | Hash of player answers and battle right answers | nil |
+| player_comparison | 99 | Array | For each question, true if the player answered it right. Otherwise, false | Empty |
+| @player_points | 102 | Integer | Number of right answered questions | 0 |
+| current_player_answers | 116 | Array | Answers of player 1 | nil |
+| adversary_answers | 117 | Array | Answers of player 2 | nil |
+| @current_player_stats | 118 | Array | Points and time of player 2 | nil |
+| @adversary_stats | 119 | Array | Points and time of player 2 | nil |
+| random_user | 133 | Object | Hash of people | nil |
+
+### 2.4. Post
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| new | `**` | Post | Instantiates new post |
+| create | `**` | String | Creates new post |
+| show | `**` | Post | Shows single post |
+| index | `**` | Relation of Posts | Show all posts |
+| edit | `**` | Post | Edit post |
+| update | `**` | String | Update post |
+| user_name | user_id: integer | User | Get user who created the post |
+| rate_post | `**` | Post | Rates a post |
+| destroy | `**` | Boolean | Destroys a post |
+| post_params | `**` | Hash | Requires parameters for Post |
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| @post | 7 | Object | A new post | nil |
+| @posts | 27 | Relation of objects | All posts created | nil |
+| user | 45 | Object | A user | nil |
+| post | 50 | Object | A single post | nil |
+
+
 ## 3. Helpers
-* nothing to do
+
+
 
 ## 4. Observations
 
