@@ -177,7 +177,8 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
-| comment | 38 | Comment | A comment | `**` |
+| @comment | 7 | Object | A comment object | nil |
+| comment | 38 | Comment | A comment | nil |
 
 ### 2.2. Topic
 
@@ -195,8 +196,8 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value |
 | ---- | ---- | ---- | -------- | ------------- |
-| topic | 10 | Topic | A topic | `**` |
-| topics | 27 |Topic | All topics | `**` |
+| @topic | 10 | Object | A topic object | nil |
+| @topics | 27 |Objects | All topics objects | nil |
 
 
 ### 2.3. Battle
