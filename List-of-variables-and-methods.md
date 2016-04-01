@@ -114,11 +114,45 @@ This page contains the variables and methods of the project
 | hit_rate| `**`| Number | The percentage of people who aced the questions |
 | next_question | `**` | Question | Summons the next question|
 | users_hit_rate | `**` | Number | Percentage of aces from people of ENEMAMIGO |
-| update | `**` | Comment | Update attributes of comment that user wants to edit, in case of sucess gives a message otherwise returns to edit of comment and post |
-| rate_comment | `**` | Comment | Rate comment, in case of sucess save comment otherwise reload page |
-| destroy | `**` | String | Destroy comment and gives a message |
-| show | `**` | Comment | Find and show comment |
-| comment_params | `**` | Hash | Require params of comment |
+| total_hit_rate | `**` | Number | Percentage of ENEMAMIGO and of open data |
+| data | `**` | Hash | Graph info |
+| method_missing | `**` | Number| Machine learning |
+| alternatives_count_valid? | `**` | Boolean | Counts the number of options |
+| check_alternatives_number | `**` | Number | Check alternative numbers |
+
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| year | 6 | Int | Year of the question |  |
+| area | 7 | String | Field of the question |  |
+| number | 8 | Int | Question number |  |
+| enunciation | 9 | String | Year of the question |  |
+| alternatives | 10 | String | Question alternative |  |
+| ight_answer | 11 | Char | The right alternative as a letter|  |
+
+### 1.8. Alternative
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| question | 3 | Object | Question atatched to the alternative |  |
+| etter | 4 | Char | The right alternative’s letter |  |
+| description | 6 | String | The alternative’s description |  |
+
+### 1.9. Exam
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| question | 3 | Array de Char | Question from the exam |  |
+| etter | 4 | Array de Char | The right answers of the exam |  |
+| description | 5 | Array de Char | The user’s answer |  |
+
+
 ## 2. Controllers
 ### 2.1. Comment
 
@@ -232,6 +266,30 @@ __¹ if/else statement__
 | user | 45 | Object | A user | nil |
 | post | 50 | Object | A single post | nil |
 
+
+### 2.5. Question
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| index | `**` | Question | Displays the list of all questions |
+| New | `**` | Question | Displays a new question|
+| create | `**` | Question | Creates a new question |
+| destroy | `**` | Question |Deletes a question |
+| edit | `**` | Question | Question edition made by an admin |
+| update | `**` | Question | Enables the update of a question |
+| show | `**` | Question | Displays a question |
+| answer | `**` | Question | Displays the page of the question answer |
+| catergory | `**` | Question | Displays the list of all questions |
+| New | `**` | Question | Displays a new question|
+| create | `**` | Question | Creates a new question |
+| destroy | `**` | Question |Deletes a question |
+| edit | `**` | Question | Question edition made by an admin |
+| update | `**` | Question | Enables the update of a question |
+| show | `**` | Question | Displays a question |
+| answer | `**` | Question | Displays the page of the question answer |
+| answer | `**` | Question | Displays the page of the question answer |
 
 ## 3. Helpers
 
