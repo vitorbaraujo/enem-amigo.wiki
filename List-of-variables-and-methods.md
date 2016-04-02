@@ -481,10 +481,10 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name        | Line         | Type  | Receives | Default Value |
-|:-------------:|:-------------:|:-------------:|:-------------:|
-|page_title|4|String|A space| ``  |
-|base_title|5 |String  |A tittle  |'Enem Amigo'|
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+|page_title|4|String|A space.| ``  |
+|base_title|5|String  |A tittle.  |'Enem Amigo'|
 
 * __Methods__
 
