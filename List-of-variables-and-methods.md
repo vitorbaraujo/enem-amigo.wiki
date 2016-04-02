@@ -31,13 +31,12 @@ This page contains the variables and methods of the project
 * [3.1. Application](#31-application)
 * [3.2. Battles](#32-battles)
 * [3.3. Exams](#33-exams)
-* [3.4. Form](#34-form)
-* [3.5. Medals](#35-medals)
-* [3.6. Notifications](#36-notifications)
-* [3.7. Posts](#37-posts)
-* [3.8. Questions](#38-questions)
-* [3.9. Sessions](#39-sessions)
-* [3.10. Users](#310-users)
+* [3.4. Medals](#34-medals)
+* [3.5. Notifications](#35-notifications)
+* [3.6. Posts](#36-posts)
+* [3.7. Questions](#37-questions)
+* [3.8. Sessions](#38-sessions)
+* [3.9. Users](#39-users)
 
 [4. Observations](#4-observations)
 
@@ -545,11 +544,7 @@ __¹ if/else statement__
 | push_questions_auxiliar | questions: relation of objects | Relation of questions | Take questions for an exam |
 | push_questions | auxiliar_exam: object | Exam | Insert questions in an exam and returns it |
 
-### 3.4. Form
-
-
-
-### 3.5. Medals
+### 3.4. Medals
 
 * __Variables__
 
@@ -565,7 +560,7 @@ __¹ if/else statement__
 | achieved | medal: object | Boolean | Checks if user has achieved a medal |
 | message | medal: object | String | Return instruction for a single medal |
 
-### 3.6. Notifications
+### 3.5. Notifications
 
 * __Variables__
 
@@ -583,7 +578,7 @@ __¹ if/else statement__
 | first_notification | ** | Updates user’s notification | Gives welcome notification to user |  
 
 
-### 3.7. Posts
+### 3.6. Posts
 
 * __Variables__
 
@@ -598,7 +593,7 @@ __¹ if/else statement__
 | ---- | :-------: | ---- | ----------- |
 | new_post | `**` | post | Creates a new post |
 
-### 3.8. Questions
+### 3.7. Questions
 
 * __Variables__
 
@@ -621,7 +616,7 @@ __¹ if/else statement__
 | read_questions | Json_questions | Questions created | Creates questions based on JSON document that receives ENEM’s real questions, alternatives and answers |
 | read_candidates_data | candidates_data: text, test_year:integer | Creates average information for system | This method is responsible for showing up basic information about real candidates, questions and answers |  
 
-### 3.9. Sessions
+### 3.8. Sessions
 
 * __Variables__
 
@@ -644,7 +639,7 @@ __¹ if/else statement__
 | verify_user_permission | `**` | Page | Verifies the user’s permission |
 | check_alternatives_number | `**` | Page | Redirects the user to the last page visited |
 
-### 3.10. Users
+### 3.9. Users
 
 * __Variables__
 
@@ -666,3 +661,4 @@ __¹ if/else statement__
 ## 4. Observations
 
 * `**` implies that the method takes no argument
+* Form helper don`t have variables and methods.
