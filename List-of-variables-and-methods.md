@@ -589,7 +589,26 @@ __¹ if/else statement__
 
 ### 3.8. Questions
 
+* __Variables__
 
+| Name        | Line         | Type  | Receives | Default Value |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| questions | 7 | Parser | Receives questions from JSON | -- |
+| q | 9 | Object | Questions from Parser | -- |
+| t | 27 | Object | Topics created for questions | -- |
+| student_responses | 34 | String | Student’s responses for ENEM | -- |
+| enem_feedback | 35 | String | Enem’s feedback for responses | -- |
+| test_booklet_types | 36 | String |  | -- |
+| test_booklet_types_array | 37 | Array | test_booklet_types scanned | -- | 
+| language_choice | 38 | Integer | Language choice for ENEM | -- |
+| student_hits | 40 | Integer | Student’s right answers | 0 |
+
+* __Methods__
+
+| Name        | Arguments         | Return Type  | Description |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+| read_questions | Json_questions | Questions created | Creates questions based on JSON document that receives ENEM’s real questions, alternatives and answers |
+| read_candidates_data | candidates_data: text, test_year:integer | Creates average information for system | This method is responsible for showing up basic information about real candidates, questions and answers |  
 
 ### 3.9. Sessions
 
