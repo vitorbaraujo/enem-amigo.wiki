@@ -479,7 +479,18 @@ __¹ if/else statement__
 
 ### 3.1. Application
 
+* __Variables__
 
+| Name        | Line         | Type  | Receives | Default Value |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+|page_title|4|String|A space| ``  |
+|base_title|5 |String  |A tittle  |'Enem Amigo'|
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+|full_title | page_title |String | Gives the page title.|
 
 ### 3.2. Battles
 
