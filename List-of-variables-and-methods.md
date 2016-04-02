@@ -556,6 +556,20 @@ __¹ if/else statement__
 
 ### 3.6. Notifications
 
+* __Variables__
+
+| Name        | Line         | Type  | Receives | Default Value |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| message | 4 | String | A message for a user | -- |
+| notification | 6 | Object | A created notification | -- |
+
+* __Methods__
+
+| Name        | Arguments         | Return Type  | Description |
+|:-------------:|:-------------:|:-------------:|:-------------:|
+| new_battle_notification | Battle | Sends notification | Sends a notification to a player challenged to battle |
+| battle_answer_notification | Battle, String | Notification | Sends a notification to player who challenged to check if the challenged accepted or not |
+| first_notification | ** | Updates user’s notification | Gives welcome notification to user |  
 
 
 ### 3.7. Posts
