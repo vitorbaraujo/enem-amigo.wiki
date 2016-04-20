@@ -25,6 +25,7 @@ This page contains the variables and methods of the project
 * [2.7. Notification](#27-notification)
 * [2.8. Medal](#28-medal)
 * [2.9. User](#29-user)
+* [2.10. Session](#210-session)
 
 [3. Helpers](#3-helpers)
 
@@ -473,6 +474,22 @@ __¹ if/else statement__
 | ranking | `**` | Users | A list of all users by ranking |
 | delete_profile_image | `**` | String | Deletes a profile image and gives message |
 | user_params | `**` | Hash | Gives a info hash about a user | 
+
+### 2.10. Session
+
+* __Variables__
+
+| Name | Line | Type | Receives | Default Value |
+| ---- | ---- | ---- | -------- | ------------- |
+| user | 7 | Object | Receives a User | nil |
+
+* __Methods__
+
+| Name | Arguments | Return type | Description |
+| ---- | :-------: | ---- | ----------- |
+| new | `**` | `**` | Set home_page as true. |
+| create | `**` |  String | Verify informations of user to log in. |
+| destroy| `**` | log_out or login_path | Log out. |
 
 ## 3. Helpers
 
