@@ -1,4 +1,4 @@
-This is the stylesheet of Enem Amigo.
+This is the stylesheet of Enem Amigo.no
 
 In this document you will see the recomendation of code writing about these topics:
 * [1. Coding style](#1-coding-style)
@@ -119,12 +119,12 @@ In this document you will see the recomendation of code writing about these topi
          # comment in multiple lines
          # another line
 
-* Each method should have a block of commented lines above it's definition: Name of the method (written in common english language), explanation of the method (no more than one line), parameters taken (list of parameters for expected entry), return of the method (and expected type of return)
+* Each method should have a block of commented lines above it's definition: Name of the method (written in common english language), explanation of the method, parameters taken (list of parameters for expected entry), return of the method (and expected type of return)
 
          # name: cancel_exam
          # explanation: this method destroys an exam
          # parameters:
-         # -none
+         # - none
          # return: redirection to homepage
          # def cancel_exam
          #   exam = Exam.find(params[:exam_id])
