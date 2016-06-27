@@ -498,14 +498,14 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-|page_title|4|String|A space.| ``  |
-|base_title|5|String  |A tittle.  |'Enem Amigo'|
+|page_title|4|String|A space.| ``  | n/a | n/a |
+|base_title|5|String  |A tittle.  |'Enem Amigo'| n/a | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-|full_title | page_title |String | Gives the page title.|
+|full_title | page_title |String | Gives the page title.| n/a | n/a |
 
 ### 3.2. Battles
 
@@ -513,29 +513,29 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| current_user | 22 | User | Current user | nil |
-| battle | 26 | Battle | A Battle to process result | nil |
-| player_1 | 29 | User | User corresponding to player 1 | nil |
-| player_2 | 30 | User | User corresponding to player 2 | nil |
-| player_1_comparison | 78 | Array | Array of answers check of player 1 | nil |
-| player_2_comparison | 79 | Array | Array of answers check of player 1 | nil |
-| @player_1_points | 83 | Integer | Points of player 1 | nil |
-| @player_2_points | 84 | Integer | Points of player 2 | nil |
+| current_user | 22 | User | Current user | nil | User | n/a |
+| battle | 26 | Battle | A Battle to process result | nil | Battle | n/a |
+| player_1 | 29 | User | User corresponding to player 1 | nil | User | n/a |
+| player_2 | 30 | User | User corresponding to player 2 | nil | User | n/a |
+| player_1_comparison | 78 | Array | Array of answers check of player 1 | nil | n/a | n/a |
+| player_2_comparison | 79 | Array | Array of answers check of player 1 | nil | n/a | n/a |
+| @player_1_points | 83 | Integer | Points of player 1 | nil | n/a | n/a |
+| @player_2_points | 84 | Integer | Points of player 2 | nil | n/a | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| player_started? | battle: object | Boolean | Checks if player has started the battle |
-| start_battle | battle: object | Battle | Starts battle |
-| is_player_1? | battle: object | Boolean | Checks if player 1 is playing |
-| process_result | `**` | Battle | Process result of a battle |
-| verify_participation | `**` | String | Checks if the player already participated the battle |
-| verify_all_played | `**` | String | Checks if the battle has been finished |
-| verify_current_user_played | `**` | String | Checks who participated the battle |
-| count_questions | `**` | Integer | Counts number of right answers of players 1 and 2 |
-| process_time | battle: object | Battle | Process time of a battle |
-| question_number | battle: object | Integer | Finds number of a question |
+| player_started? | battle: object | Boolean | Checks if player has started the battle | n/a | n/a |
+| start_battle | battle: object | Battle | Starts battle | n/a | n/a |
+| is_player_1? | battle: object | Boolean | Checks if player 1 is playing | n/a | n/a |
+| process_result | `**` | Battle | Process result of a battle | n/a | n/a |
+| verify_participation | `**` | String | Checks if the player already participated the battle | n/a | n/a |
+| verify_all_played | `**` | String | Checks if the battle has been finished | n/a | n/a |
+| verify_current_user_played | `**` | String | Checks who participated the battle | n/a | n/a |
+| count_questions | `**` | Integer | Counts number of right answers of players 1 and 2 | n/a | n/a |
+| process_time | battle: object | Battle | Process time of a battle | n/a | n/a |
+| question_number | battle: object | Integer | Finds number of a question | n/a | n/a |
 
 ### 3.3. Exams
 
@@ -543,22 +543,22 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| question | 5 | Question | A single question | nil |
-| @math_questions | 16 | Question | Array of questions | nil |
-| @humans_questions | 17 | Question | Array of questions | nil |
-| @language_questions | 18 | Question | Array of questions | nil |
-| @nature_questions | 19 | Question | Array of questions | nil |
-| auxiliar_exam | 21 | Exam | Array of questions | nil |
-| @exam | 30 | Exam | Single exam | nil |
-| single_question | 35 | Question | Single exam | nil |
+| question | 5 | Question | A single question | nil | Question | n/a |
+| @math_questions | 16 | Question | Array of questions | nil | Question | n/a |
+| @humans_questions | 17 | Question | Array of questions | nil | Question | n/a |
+| @language_questions | 18 | Question | Array of questions | nil | Question | n/a |
+| @nature_questions | 19 | Question | Array of questions | nil | Question | n/a |
+| auxiliar_exam | 21 | Exam | Array of questions | nil | Exam | n/a |
+| @exam | 30 | Exam | Single exam | nil | Exam | n/a |
+| single_question | 35 | Question | Single exam | nil | Question | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| fill_user_answers | exam: object | Exam | Check user answers in an exam |
-| push_questions_auxiliar | questions: relation of objects | Relation of questions | Take questions for an exam |
-| push_questions | auxiliar_exam: object | Exam | Insert questions in an exam and returns it |
+| fill_user_answers | exam: object | Exam | Check user answers in an exam | n/a | n/a |
+| push_questions_auxiliar | questions: relation of objects | Relation of questions | Take questions for an exam | n/a | n/a |
+| push_questions | auxiliar_exam: object | Exam | Insert questions in an exam and returns it | n/a | n/a |
 
 ### 3.4. Medals
 
@@ -566,15 +566,15 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| missing_medals | 6 | Array | Medals of user | nil |
+| missing_medals | 6 | Array | Medals of user | nil | Medals | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| check_medals | `**` | Array | Check medals of user |
-| achieved | medal: object | Boolean | Checks if user has achieved a medal |
-| message | medal: object | String | Return instruction for a single medal |
+| check_medals | `**` | Array | Check medals of user | n/a | n/a |
+| achieved | medal: object | Boolean | Checks if user has achieved a medal | n/a | 
+| message | medal: object | String | Return instruction for a single medal | n/a |
 
 ### 3.5. Notifications
 
@@ -582,16 +582,16 @@ __¹ if/else statement__
 
 | Name        | Line         | Type  | Receives | Default Value | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
-| message | 4 | String | A message for a user | -- |
-| notification | 6 | Object | A created notification | -- |
+| message | 4 | String | A message for a user | -- | n/a | n/a |
+| notification | 6 | Object | A created notification | -- | n/a | n/a |
 
 * __Methods__
 
 | Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
-| new_battle_notification | Battle | Sends notification | Sends a notification to a player challenged to battle |
-| battle_answer_notification | Battle, String | Notification | Sends a notification to player who challenged to check if the challenged accepted or not |
-| first_notification | ** | Updates user’s notification | Gives welcome notification to user |  
+| new_battle_notification | Battle | Sends notification | Sends a notification to a player challenged to battle | n/a | n/a |
+| battle_answer_notification | Battle, String | Notification | Sends a notification to player who challenged to check if the challenged accepted or not | n/a | n/a |
+| first_notification | ** | Updates user’s notification | Gives welcome notification to user | n/a | n/a |  
 
 
 ### 3.6. Posts
@@ -600,14 +600,14 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| @post | 4 | Post | A new post | Nil |
+| @post | 4 | Post | A new post | Nil | Post | n/a |
 
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| new_post | `**` | post | Creates a new post |
+| new_post | `**` | post | Creates a new post | n/a | n/a |
 
 ### 3.7. Questions
 
@@ -615,22 +615,22 @@ __¹ if/else statement__
 
 | Name        | Line         | Type  | Receives | Default Value | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
-| questions | 7 | Parser | Receives questions from JSON | -- |
-| q | 9 | Object | Questions from Parser | -- |
-| t | 27 | Object | Topics created for questions | -- |
-| student_responses | 34 | String | Student’s responses for ENEM | -- |
-| enem_feedback | 35 | String | Enem’s feedback for responses | -- |
-| test_booklet_types | 36 | String |  | -- |
-| test_booklet_types_array | 37 | Array | test_booklet_types scanned | -- | 
-| language_choice | 38 | Integer | Language choice for ENEM | -- |
-| student_hits | 40 | Integer | Student’s right answers | 0 |
+| questions | 7 | Parser | Receives questions from JSON | -- | Question | n/a |
+| q | 9 | Object | Questions from Parser | -- | n/a | n/a |
+| t | 27 | Object | Topics created for questions | -- | Topics | n/a |
+| student_responses | 34 | String | Student’s responses for ENEM | -- | n/a | n/a |
+| enem_feedback | 35 | String | Enem’s feedback for responses | -- | n/a | n/a |
+| test_booklet_types | 36 | String |  | -- | n/a | n/a |
+| test_booklet_types_array | 37 | Array | test_booklet_types scanned | -- | n/a | n/a | 
+| language_choice | 38 | Integer | Language choice for ENEM | -- | n/a | n/a |
+| student_hits | 40 | Integer | Student’s right answers | 0 | n/a | n/a |
 
 * __Methods__
 
 | Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
-| read_questions | Json_questions | Questions created | Creates questions based on JSON document that receives ENEM’s real questions, alternatives and answers |
-| read_candidates_data | candidates_data: text, test_year:integer | Creates average information for system | This method is responsible for showing up basic information about real candidates, questions and answers |  
+| read_questions | Json_questions | Questions created | Creates questions based on JSON document that receives ENEM’s real questions, alternatives and answers | n/a | n/a |
+| read_candidates_data | candidates_data: text, test_year:integer | Creates average information for system | This method is responsible for showing up basic information about real candidates, questions and answers | n/a | n/a| 
 
 ### 3.8. Sessions
 
@@ -638,22 +638,22 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| session[:user_id] | 4 | Int | Current user’s ID | Nil |
-| @current_user | 8 | Nil | Nil | Nil |
-| user | 29 | User | User | Nil |
+| session[:user_id] | 4 | Int | Current user’s ID | Nil | n/a | n/a |
+| @current_user | 8 | Nil | Nil | Nil | User | n/a |
+| user | 29 | User | User | Nil | User | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| log_in| user: Object| Session | Logs the user in the page |
-| current_user | `**` | User | Returns the current user |
-| logged_in? | `**` | Boolean | Verifies if the user is logged in |
-| log_out | `**` | Nil | Logs the user out the page |
-| authenticate_user | `**` | Page | User validation|
-| uthenticate_admin | `**` | Page| Admin validation |
-| verify_user_permission | `**` | Page | Verifies the user’s permission |
-| check_alternatives_number | `**` | Page | Redirects the user to the last page visited |
+| log_in| user: Object| Session | Logs the user in the page | n/a | n/a |
+| current_user | `**` | User | Returns the current user | n/a | n/a |
+| logged_in? | `**` | Boolean | Verifies if the user is logged in | n/a | n/a |
+| log_out | `**` | Nil | Logs the user out the page | n/a | n/a |
+| authenticate_user | `**` | Page | User validation| n/a | n/a |
+| authenticate_admin | `**` | Page| Admin validation | n/a | n/a |
+| verify_user_permission | `**` | Page | Verifies the user’s permission | n/a | n/a |
+| check_alternatives_number | `**` | Page | Redirects the user to the last page visited | n/a | n/a |
 
 ### 3.9. Users
 
@@ -661,18 +661,19 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| ranking | 4 | Users | Current user’s ranking | Nil |
-| @top10 | 5 | Users | Top 10 users | Nil |
-| @user_level | 10 | Int | User’s level | Nil |
+| ranking | 4 | Users | Current user’s ranking | Nil | n/a | 1...10 |
+| @top10 | 5 | Users | Top 10 users | Nil | n/a | 1...10 |
+| @user_level | 10 | Int | User’s level | Nil | n/a | 0...100 |
 
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| top10| user: Object| Session | Displays the 10 users in the ranking |
-| find_level | user_points: int | Int | Returns the current user’s level |
-| update_user_leve | `**` | Int | Updates the user level |
+| top10| user: Object| Session | Displays the 10 users in the ranking | n/a | n/a |
+| find_level | user_points: int | Int | Returns the current user’s level | n/a | n/a |
+| update_user_level | `**` | Int | Updates the user level | n/a | n/a |
+
 
 ## 4. Observations
 
