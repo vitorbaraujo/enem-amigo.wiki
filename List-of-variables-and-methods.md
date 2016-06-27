@@ -46,72 +46,71 @@ This page contains the variables and methods of the project
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
-| user_ratings | 2 | Text | User ratings of comments | nil |
-| content | 3 | Text | Content of comments | nil |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
+| user_ratings | 2 | Array | User ratings of comments | nil | n/a | 0...number of users |
+| content | 3 | Text | Content of comments | nil | n/a | 1 |
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
-| count_comment_rates | `**` | Integer | Count user ratings of comments |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ----------- | ----------- | ------------ | ------ |
+| count_comment_rates | `**` | Integer | Count user ratings of comments | *** | 0...number of users |
 
 ### 1.2. Candidate
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
-| general_average | 2 | Decimal | General average of candidate | nil |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ | 
+| general_average | 2 | Decimal | General average of candidate | nil | percentage | 0...100% |
 
 ### 1.3. Topic
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
-| name | 2 | Strings | Name of topic | nil |
-| question_id |  | Integer | ID of topic’s question | nil |
-| description | 3 | Text | Description of topic | nil |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
+| name | 2 | Strings | Name of topic | nil | n/a | none |
+| question_id | - | Integer | ID of topic’s question | nil | n/a | 1...number of questions |
+| description | 3 | Text | Description of topic | nil | n/a | none |
 
 ### 1.4. Battle
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
-| questions | 15 | Relation of objects | 10 random questions if category is not set. Otherwise, receives 10 questions from that category | empty |
-| category | 15 | String | Category of the battle | nil |
-| player_1_start | 19 | Boolean | Confirmation that player 1 started the battle | false |
-| player_2_start | 19 | Boolean | Confirmation that player 2 started the battle | false |
-| processed | -- | Boolean | True if battle if processed. Otherwise, receives false | false |
-| player_1_answers | -- | Array of characters | Letters of answered questions by player 1 | empty |
-| player_2_answers | -- | Array of characters | Letters of answered questions by player 2 | empty |
-| player_1_time | -- | Time | Time of the battle after player 1 finishes it | nil |
-| player_2_time | -- | Time | Time of the battle after player 2 finishes it | nil |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
+| questions | 15 | Relation of objects | 10 random questions if category is not set. Otherwise, receives 10 questions from that category | empty | question | always 10 |
+| category | 15 | String | Category of the battle | nil | category | always 1 |
+| player_1_start | 19 | Boolean | Confirmation that player 1 started the battle | false | n/a | true-false |
+| player_2_start | 19 | Boolean | Confirmation that player 2 started the battle | false | n/a | true-false |
+| processed | -- | Boolean | True if battle if processed. Otherwise, receives false | false | n/a | true-false |
+| player_1_answers | -- | Array of characters | Letters of answered questions by player 1 | empty | letter | 0...10 |
+| player_2_answers | -- | Array of characters | Letters of answered questions by player 2 | empty | letter | 0...10 |
+| player_1_time | -- | Time | Time of the battle after player 1 finishes it | nil | seconds | 0...600 |
+| player_2_time | -- | Time | Time of the battle after player 2 finishes it | nil | seconds | 0...600 |
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
-| generate_questions | `**` | Relation of questions | Creates set of questions for a single battle |
-| all_played? | `**` | Boolean | Checks if both players have played the battle |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ----------- | ----------- | ------------ | ------ |
+| generate_questions | `**` | Relation of questions | Creates set of questions for a single battle | question | 0...10 |
+| all_played? | `**` | Boolean | Checks if both players have played the battle | n/a | true-false |
 
 ### 1.5. Post
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
-| user_ratings | 6 | Array | IDs of people who rated the post | empty |
-| content | 7 | String | Content of the topic | nil |
-
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
+| user_ratings | 6 | Array | IDs of people who rated the post | empty | user | 0...number of users |
+| content | 7 | String | Content of the topic | nil | n/a | 1 |
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | count_post_rates | `**` | Integer | Counts how many people have rated the post |
 
 
@@ -119,8 +118,8 @@ This page contains the variables and methods of the project
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | paragraphs | 3 | Array of strings | Paragraphs of a text | empty |
 | title | -- | String | Title of the question | nil |
 | reference | -- | String | Reference of the question | nil |
@@ -130,8 +129,8 @@ This page contains the variables and methods of the project
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | year | 6 | Int | Year of the question |  |
 | area | 7 | String | Field of the question |  |
 | number | 8 | Int | Question number |  |
@@ -141,8 +140,8 @@ This page contains the variables and methods of the project
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | hit_rate| `**`| Number | The percentage of people who aced the questions |
 | next_question | `**` | Question | Summons the next question|
 | users_hit_rate | `**` | Number | Percentage of aces from people of ENEMAMIGO |
@@ -156,8 +155,8 @@ This page contains the variables and methods of the project
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | question | 3 | Object | Question atatched to the alternative |  |
 | etter | 4 | Char | The right alternative’s letter |  |
 | description | 6 | String | The alternative’s description |  |
@@ -166,8 +165,8 @@ This page contains the variables and methods of the project
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | question | 3 | Array de Char | Question from the exam |  |
 | etter | 4 | Array de Char | The right answers of the exam |  |
 | description | 5 | Array de Char | The user’s answer |  |
@@ -176,8 +175,8 @@ This page contains the variables and methods of the project
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value | 
-|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| Name | Line | Type | Receives | Default Value |  Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
 | message | 5 | String | A message to user | nil |
 | visualized | -- | Boolean | A boolean to check if a notification is read | nil |
 | link | -- | String | Notification’s link | nil |
@@ -187,8 +186,8 @@ This page contains the variables and methods of the project
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| 
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|  ------------ | ------ |
 | achieved_instructions | 5 | Array | Instructions | empty |
 | message_instructions | 6 | Array | Instructions | empty |
 | name | 8 | String | A medal’s name | nil |
@@ -197,8 +196,8 @@ This page contains the variables and methods of the project
 
 * __Methods__
 
-| Name        | Arguments         | Return Type  | Description |
-|:-------------:|:-------------:|:-------------:|:-------------:|
+| Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
 | instructions_work | `**` | Boolean | Checks if returns valid class |
 | instructions_return_valid_class| Boolean, String | Add a Sring error if argument’s classes are incorrect | Checks if achieved_return and message_return are correct classes |
 | achived? | Object | Boolean | Evaluates (ruby) achieved instructions |
@@ -209,8 +208,8 @@ This page contains the variables and methods of the project
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| 
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|  ------------ | ------ |
 | accepted_questions | 10 | Array | Right questions | empty |
 | tried_questions | 11 | Array | Tried questions | empty |
 | answered_exams | 12 | Array | All answered exams | empty |
@@ -232,8 +231,8 @@ This page contains the variables and methods of the project
 
 * __Methods__
 
-| Name        | Arguments         | Return Type  | Description |
-|:-------------:|:-------------:|:-------------:|:-------------:|
+| Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
 | User.digest | String | String Password | Digest a String into a safe password |
 | count_questions_by_area | String | Integer | Returns the number of right questions per area |
 | find_position_in_rank | `**` | Integer | Find user’s position in ranking |
@@ -250,15 +249,15 @@ This page contains the variables and methods of the project
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | @comment | 7 | Object | A comment object | nil |
 | comment | 38 | Object | A comment | nil |
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | new | `**` | Comment | Initialize comment |
 | create | `**` | Comment | Create comment, ensure id of current user and relate post, topic and comment created |
 | edit | `**` | Comment | Find comment that user wants to edit |
@@ -272,15 +271,15 @@ This page contains the variables and methods of the project
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | @topic | 10 | Object | A topic object | nil |
 | @topics | 27 |Objects | All topics objects | nil |
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | new | `**` | Topic | Initialize topic |
 | create | `**` | Topic | Create topic, in case of sucess gives a mesage |
 | show | `**` | Topic | Show topic |
@@ -291,8 +290,8 @@ This page contains the variables and methods of the project
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | @battle | 11 | Object | Battle object | nil |
 | @question | 34 | Object | Question object | nil |
 | @pending_battles | 38 | Array | Pending user battles | nil |
@@ -317,8 +316,8 @@ This page contains the variables and methods of the project
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | new | `**` | Battle | Instantiate new Battle |
 | create | `**` | String | Create battle and respective questions |
 | show | `**` | Question | Show first question of the battle battle |
@@ -336,8 +335,8 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | @post | 7 | Object | A new post | nil |
 | @posts | 27 | Relation of objects | All posts created | nil |
 | user | 45 | Object | A user | nil |
@@ -345,8 +344,8 @@ __¹ if/else statement__
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | new | `**` | Post | Instantiates new post |
 | create | `**` | String | Creates new post |
 | show | `**` | Post | Shows single post |
@@ -362,8 +361,8 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | year | 9 | Int | Year of the question |  |
 | number | 9 | Int | Number of the question |  |
 | id | 13 | Int | Question ID |  |
@@ -382,8 +381,8 @@ __¹ if/else statement__
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | index | `**` | Question | Displays the list of all questions |
 | New | `**` | Question | Displays a new question|
 | create | `**` | Question | Creates a new question |
@@ -407,14 +406,14 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | questions | 14 | String | Receives a question array |  |
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | select_exam | `**` | Selects an exam | Redirects to a page for the selection of an exam |
 | exams_statistics | `**` | Shows an exam’s statistics | Redirects to a page containing an exam’s statistics|
 | answer_exam | `**` | Shows exam’s answer | Redirects to a page to answer an exam |
@@ -425,14 +424,14 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
 | notifications | 4 | Object | A user’s notifications and unread notifications | -- |
 
 * __Methods__
 
-| Name        | Arguments         | Return Type  | Description |
-|:-------------:|:-------------:|:-------------:|:-------------:|
+| Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
 | Index | `**` | Relation of Notifications | Returns a user’s notifications |
 | Read | `**` | Updates attributes | Updates unread notifications after user reads them |
 
@@ -440,30 +439,30 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| 
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|  ------------ | ------ |
 | missing_medals | 7 | Object | Medals a user doesn’t have | -- |
 
 * __Methods__
 
-| Name        | Arguments         | Return Type  | Description |
-|:-------------:|:-------------:|:-------------:|:-------------:|
+| Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
 | index | `**` | Relation of Medals | Returns all medals a user does not have |
 
 ### 2.9. User
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| 
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|  ------------ | ------ |
 | home_page | 7 | Boolean | True | -- |
 | user | 8 | Object | A user | -- |
 | users | 53 | Object | All system users | -- |
 
 * __Methods__
 
-| Name        | Arguments         | Return Type  | Description |
-|:-------------:|:-------------:|:-------------:|:-------------:|
+| Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
 | new | `**` | User | Creates a User |
 | edit | `**` | User | Find a user |
 | destroy | `**` | String | Destroy user and gives a message |
@@ -479,14 +478,14 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | user | 7 | Object | Receives a User | nil |
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | new | `**` | `**` | Set home_page as true. |
 | create | `**` |  String | Verify informations of user to log in. |
 | destroy| `**` | log_out or login_path | Log out. |
@@ -497,23 +496,23 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 |page_title|4|String|A space.| ``  |
 |base_title|5|String  |A tittle.  |'Enem Amigo'|
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 |full_title | page_title |String | Gives the page title.|
 
 ### 3.2. Battles
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | current_user | 22 | User | Current user | nil |
 | battle | 26 | Battle | A Battle to process result | nil |
 | player_1 | 29 | User | User corresponding to player 1 | nil |
@@ -525,8 +524,8 @@ __¹ if/else statement__
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | player_started? | battle: object | Boolean | Checks if player has started the battle |
 | start_battle | battle: object | Battle | Starts battle |
 | is_player_1? | battle: object | Boolean | Checks if player 1 is playing |
@@ -542,8 +541,8 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | question | 5 | Question | A single question | nil |
 | @math_questions | 16 | Question | Array of questions | nil |
 | @humans_questions | 17 | Question | Array of questions | nil |
@@ -555,8 +554,8 @@ __¹ if/else statement__
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | fill_user_answers | exam: object | Exam | Check user answers in an exam |
 | push_questions_auxiliar | questions: relation of objects | Relation of questions | Take questions for an exam |
 | push_questions | auxiliar_exam: object | Exam | Insert questions in an exam and returns it |
@@ -565,14 +564,14 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | missing_medals | 6 | Array | Medals of user | nil |
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | check_medals | `**` | Array | Check medals of user |
 | achieved | medal: object | Boolean | Checks if user has achieved a medal |
 | message | medal: object | String | Return instruction for a single medal |
@@ -581,15 +580,15 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name        | Line         | Type  | Receives | Default Value |
-|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| Name        | Line         | Type  | Receives | Default Value | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
 | message | 4 | String | A message for a user | -- |
 | notification | 6 | Object | A created notification | -- |
 
 * __Methods__
 
-| Name        | Arguments         | Return Type  | Description |
-|:-------------:|:-------------:|:-------------:|:-------------:|
+| Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
 | new_battle_notification | Battle | Sends notification | Sends a notification to a player challenged to battle |
 | battle_answer_notification | Battle, String | Notification | Sends a notification to player who challenged to check if the challenged accepted or not |
 | first_notification | ** | Updates user’s notification | Gives welcome notification to user |  
@@ -599,23 +598,23 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | @post | 4 | Post | A new post | Nil |
 
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | new_post | `**` | post | Creates a new post |
 
 ### 3.7. Questions
 
 * __Variables__
 
-| Name        | Line         | Type  | Receives | Default Value |
-|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| Name        | Line         | Type  | Receives | Default Value | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
 | questions | 7 | Parser | Receives questions from JSON | -- |
 | q | 9 | Object | Questions from Parser | -- |
 | t | 27 | Object | Topics created for questions | -- |
@@ -628,8 +627,8 @@ __¹ if/else statement__
 
 * __Methods__
 
-| Name        | Arguments         | Return Type  | Description |
-|:-------------:|:-------------:|:-------------:|:-------------:|
+| Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
+|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
 | read_questions | Json_questions | Questions created | Creates questions based on JSON document that receives ENEM’s real questions, alternatives and answers |
 | read_candidates_data | candidates_data: text, test_year:integer | Creates average information for system | This method is responsible for showing up basic information about real candidates, questions and answers |  
 
@@ -637,16 +636,16 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | session[:user_id] | 4 | Int | Current user’s ID | Nil |
 | @current_user | 8 | Nil | Nil | Nil |
 | user | 29 | User | User | Nil |
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | log_in| user: Object| Session | Logs the user in the page |
 | current_user | `**` | User | Returns the current user |
 | logged_in? | `**` | Boolean | Verifies if the user is logged in |
@@ -660,8 +659,8 @@ __¹ if/else statement__
 
 * __Variables__
 
-| Name | Line | Type | Receives | Default Value |
-| ---- | ---- | ---- | -------- | ------------- |
+| Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
+| ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
 | ranking | 4 | Users | Current user’s ranking | Nil |
 | @top10 | 5 | Users | Top 10 users | Nil |
 | @user_level | 10 | Int | User’s level | Nil |
@@ -669,8 +668,8 @@ __¹ if/else statement__
 
 * __Methods__
 
-| Name | Arguments | Return type | Description |
-| ---- | :-------: | ---- | ----------- |
+| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |
 | top10| user: Object| Session | Displays the 10 users in the ranking |
 | find_level | user_points: int | Int | Returns the current user’s level |
 | update_user_leve | `**` | Int | Updates the user level |
@@ -678,4 +677,5 @@ __¹ if/else statement__
 ## 4. Observations
 
 * `**` implies that the method takes no argument
+* `***` in measure unit implies that the variable is incremented once at a time
 * Form helper don`t have variables and methods.
