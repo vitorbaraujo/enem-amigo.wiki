@@ -110,8 +110,8 @@ This page contains the variables and methods of the project
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
-| ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| count_post_rates | `**` | Integer | Counts how many people have rated the post |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ |  |  |
+| count_post_rates | `**` | Integer | Counts how many people have rated the post | users | 0...number of users |
 
 
 ### 1.6. Text
@@ -120,9 +120,9 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| paragraphs | 3 | Array of strings | Paragraphs of a text | empty |
-| title | -- | String | Title of the question | nil |
-| reference | -- | String | Reference of the question | nil |
+| paragraphs | 3 | Array of strings | Paragraphs of a text | empty | paragraphs | none |
+| title | -- | String | Title of the question | nil | title | always 1 |
+| reference | -- | String | Reference of the question | nil | reference | none |
 
 
 ### 1.7. Question
@@ -131,25 +131,25 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| year | 6 | Int | Year of the question |  |
-| area | 7 | String | Field of the question |  |
-| number | 8 | Int | Question number |  |
-| enunciation | 9 | String | Year of the question |  |
-| alternatives | 10 | String | Question alternative |  |
-| ight_answer | 11 | Char | The right alternative as a letter|  |
+| year | 6 | Int | Year of the question | 0 |  |  |
+| area | 7 | String | Field of the question | "" |  |  |
+| number | 8 | Int | Question number | 0 | number |  |
+| enunciation | 9 | String | Explanation of the question | "" | enunciation | always 1 |
+| alternatives | 10 | String | Alternatives of a question | nil | alternative | always 5 |
+| right_answer | 11 | Char | The right alternative as a letter| '' | letter | 0...1 |
 
 * __Methods__
 
-| Name | Arguments | Return type | Description | Measure Unit | Limits |
+| Name | Arguments | Return type | Description | Default Value | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| hit_rate| `**`| Number | The percentage of people who aced the questions |
-| next_question | `**` | Question | Summons the next question|
-| users_hit_rate | `**` | Number | Percentage of aces from people of ENEMAMIGO |
-| total_hit_rate | `**` | Number | Percentage of ENEMAMIGO and of open data |
-| data | `**` | Hash | Graph info |
-| method_missing | `**` | Number| Machine learning |
-| alternatives_count_valid? | `**` | Boolean | Counts the number of options |
-| check_alternatives_number | `**` | Number | Check alternative numbers |
+| hit_rate | `**`| Number | The percentage of people who accepted the questions | nil | percentage | 0...100% |
+| next_question | `**` | Question | Summons the next question | nil | n/a | always 1 |
+| users_hit_rate | `**` | Number | Percentage of aces from people of ENEMAMIGO | 0 | users_hit_rate | 0...100% |
+| total_hit_rate | `**` | Number | Percentage of ENEMAMIGO and of open data | 0 | total_hit_rate | 0...100% |
+| data | `**` | Hash | Graph info | nil | n/a | n/a |
+| method_missing | `**` | Number| Machine learning | nil | n/a | n/a |
+| alternatives_count_valid? | `**` | Boolean | Counts the number of options | true | n/a | true-false |
+| check_alternatives_number | `**` | Number | Check alternative numbers | nil | n/a | n/a |
 
 ### 1.8. Alternative
 
@@ -157,9 +157,9 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| question | 3 | Object | Question atatched to the alternative |  |
-| etter | 4 | Char | The right alternative’s letter |  |
-| description | 6 | String | The alternative’s description |  |
+| question | 3 | Object | Question attached to the alternative | nil | question | 1 |
+| letter | 4 | Char | The right alternative’s letter | '' | letter | 1 |
+| description | 6 | String | The alternative’s description | nil | description | 1 |
 
 ### 1.9. Exam
 
@@ -167,9 +167,9 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| question | 3 | Array de Char | Question from the exam |  |
-| etter | 4 | Array de Char | The right answers of the exam |  |
-| description | 5 | Array de Char | The user’s answer |  |
+| question | 3 | Array of Char | Question from the exam | nil | question | 1 |
+| letter | 4 | Array of Char | The right answers of the exam | '' | letter | 1 |
+| description | 5 | Array of Char | The user’s answer | "" | description | 1 |
 
 ### 1.10. Notification
 
@@ -177,10 +177,10 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value |  Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
-| message | 5 | String | A message to user | nil |
-| visualized | -- | Boolean | A boolean to check if a notification is read | nil |
-| link | -- | String | Notification’s link | nil |
-| sender | -- | String | Sender of the notification | nil |
+| message | 5 | String | A message to user | nil | n/a | n/a |
+| visualized | -- | Boolean | A boolean to check if a notification is read | nil | n/a | n/a |
+| link | -- | String | Notification’s link | nil | n/a | n/a |
+| sender | -- | String | Sender of the notification | nil | n/a | n/a |
 
 ### 1.11. Medal
 
@@ -188,20 +188,20 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|  ------------ | ------ |
-| achieved_instructions | 5 | Array | Instructions | empty |
-| message_instructions | 6 | Array | Instructions | empty |
-| name | 8 | String | A medal’s name | nil |
-| description | 9 | Text | A medal’s description | nil |
-| image | 10 | String | A medal’s image | nil |
+| achieved_instructions | 5 | Array | Instructions | empty | n/a | n/a |
+| message_instructions | 6 | Array | Instructions | empty | n/a | n/a |
+| name | 8 | String | A medal’s name | nil | n/a | n/a |
+| description | 9 | Text | A medal’s description | nil | n/a | n/a |
+| image | 10 | String | A medal’s image | nil | n/a | n/a |
 
 * __Methods__
 
 | Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
-| instructions_work | `**` | Boolean | Checks if returns valid class |
-| instructions_return_valid_class| Boolean, String | Add a Sring error if argument’s classes are incorrect | Checks if achieved_return and message_return are correct classes |
-| achived? | Object | Boolean | Evaluates (ruby) achieved instructions |
-| message | Object | String | Evaluates (ruby) messages from user |
+| instructions_work | `**` | Boolean | Checks if returns valid class | n/a | n/a |
+| instructions_return_valid_class| Boolean, String | Add a String error if argument’s classes are incorrect | Checks if achieved_return and message_return are correct classes | n/a | n/a |
+| achieved? | Object | Boolean | Evaluates (ruby) achieved instructions | n/a | n/a |
+| message | Object | String | Evaluates (ruby) messages from user | n/a | n/a |
 
 
 ### 1.12. User
@@ -210,24 +210,24 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|  ------------ | ------ |
-| accepted_questions | 10 | Array | Right questions | empty |
-| tried_questions | 11 | Array | Tried questions | empty |
-| answered_exams | 12 | Array | All answered exams | empty |
-| exam_perfomance | 13 | Array | Perfomance in exams | empty |
-| profile_image | 14 | String | A link to the image | nil |
-| name | 24 | String | User's name | nil |
-| nickname | 25 | String | User's nickname | nil |
-| email | 26 | String | User's e-mail | nil |
-| password | 29 | String | Password | nil |
-| i | 37,48 | Integer | -- | nil |
-| q | 82 | Question | A question | nil |
-| result | 89 | Float | Questions right divided by all questions | nil |
-| perfomance | 94 | Float | Percentage of average perfomance | nil |
-| points | -- | Integer | Points from answering in the system | 0 |
-| level | -- | Integer | Level gained by having points | 0 |
-| role_admin | -- | Boolean | Checks if user is administrator | False |
-| battle_points | -- | Integer | Points from winning battles | 0 |
-| wins | -- | Integer | How many battles the user has won | 0 |
+| accepted_questions | 10 | Array | Right questions | empty | question | 0...number of questions |
+| tried_questions | 11 | Array | Tried questions | empty | question | 0...number of questions |
+| answered_exams | 12 | Array | All answered exams | empty | exam | 0...number of exams |
+| exam_performance | 13 | Array | Performance in exams | empty | percentage | 0...100% |
+| profile_image | 14 | String | A link to the image | nil | n/a | n/a |
+| name | 24 | String | User's name | nil | n/a | n/a |
+| nickname | 25 | String | User's nickname | nil | n/a | n/a |
+| email | 26 | String | User's e-mail | nil | n/a | n/a |
+| password | 29 | String | Password | nil | n/a | n/a |
+| i | 37,48 | Integer | -- | nil | iterator | 0...3 |
+| q | 82 | Question | A question | nil | iterator | 0...number of questions |
+| result | 89 | Float | Questions right divided by all questions | nil | percentage | 0...1 |
+| performance | 94 | Float | Percentage of average performance | nil | percentage | 0...100% |
+| points | -- | Integer | Points from answering in the system | 0 | 0 | 0...(number of questions*5) |
+| level | -- | Integer | Level gained by having points | 0 | level | 0...100 |
+| role_admin | -- | Boolean | Checks if user is administrator | False | n/a | n/a |
+| battle_points | -- | Integer | Points from winning battles | 0 | points | 0...10 |
+| wins | -- | Integer | How many battles the user has won | 0 | wins | 0...100 |
 
 * __Methods__
 
