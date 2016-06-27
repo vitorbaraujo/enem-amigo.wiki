@@ -131,9 +131,9 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| year | 6 | Int | Year of the question | 0 |  |  |
-| area | 7 | String | Field of the question | "" |  |  |
-| number | 8 | Int | Question number | 0 | number |  |
+| year | 6 | Int | Year of the question | 0 | n/a | n/a |
+| area | 7 | String | Field of the question | "" | n/a | n/a |
+| number | 8 | Int | Question number | 0 | number | n/a |
 | enunciation | 9 | String | Explanation of the question | "" | enunciation | always 1 |
 | alternatives | 10 | String | Alternatives of a question | nil | alternative | always 5 |
 | right_answer | 11 | Char | The right alternative as a letter| '' | letter | 0...1 |
