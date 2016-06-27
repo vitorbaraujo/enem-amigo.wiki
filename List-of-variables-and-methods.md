@@ -141,7 +141,7 @@ This page contains the variables and methods of the project
 * __Methods__
 
 | Name | Arguments | Return type | Description | Default Value | Measure Unit | Limits |
-| ---- | :-------: | ---- | ----------- | ------------ | ------ |
+| ---- | :-------: | ---- | ----------- | ------------ | ------ | ----- |
 | hit_rate | `**`| Number | The percentage of people who accepted the questions | nil | percentage | 0...100% |
 | next_question | `**` | Question | Summons the next question | nil | n/a | always 1 |
 | users_hit_rate | `**` | Number | Percentage of aces from people of ENEMAMIGO | 0 | users_hit_rate | 0...100% |
