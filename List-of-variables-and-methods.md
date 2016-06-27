@@ -233,16 +233,16 @@ This page contains the variables and methods of the project
 
 | Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
-| User.digest | String | String Password | Digest a String into a safe password |
-| count_questions_by_area | String | Integer | Returns the number of right questions per area |
-| find_position_in_rank | `**` | Integer | Find user’s position in ranking |
-| total_accepted_questions | `**` | Integer | Returns the number of questions the user has answered correctly |
-| data | `**` | Array | All questions by area |
-| sum_exam_perfomance | `**` | Integer  | Calculate user’s perfomance in exams |
-| progress | `**` | Float | Percentage of how many questions user has answered |
-| battles | `**` | Array | Sort all user’s battles |
-| average_perfomance | String | Float | Calculates average perfomance of user by how many questions he answered right divided by how many he tried and failed |
-| classification | String | String | Classifies user as begginer, intermediate or advanced |  
+| User.digest | String | String Password | Digest a String into a safe password | n/a | n/a |
+| count_questions_by_area | String | Integer | Returns the number of right questions per area | n/a | n/a |
+| find_position_in_rank | `**` | Integer | Find user’s position in ranking | n/a | n/a |
+| total_accepted_questions | `**` | Integer | Returns the number of questions the user has answered correctly | n/a | n/a |
+| data | `**` | Array | All questions by area | n/a | n/a |
+| sum_exam_perfomance | `**` | Integer  | Calculate user’s perfomance in exams | n/a | n/a |
+| progress | `**` | Float | Percentage of how many questions user has answered | n/a | n/a |
+| battles | `**` | Array | Sort all user’s battles | n/a | n/a |
+| average_perfomance | String | Float | Calculates average perfomance of user by how many questions he answered right divided by how many he tried and failed | n/a | n/a |
+| classification | String | String | Classifies user as begginer, intermediate or advanced | n/a | n/a |
 
 ## 2. Controllers
 ### 2.1. Comment
@@ -251,21 +251,21 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| @comment | 7 | Object | A comment object | nil |
-| comment | 38 | Object | A comment | nil |
+| @comment | 7 | Object | A comment object | nil | n/a | n/a |
+| comment | 38 | Object | A comment | nil | n/a | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| new | `**` | Comment | Initialize comment |
-| create | `**` | Comment | Create comment, ensure id of current user and relate post, topic and comment created |
-| edit | `**` | Comment | Find comment that user wants to edit |
-| update | `**` | Comment | Update attributes of comment that user wants to edit, in case of sucess gives a message otherwise returns to edit of comment and post |
-| rate_comment | `**` | Comment | Rate comment, in case of sucess save comment otherwise reload page |
-| destroy | `**` | String | Destroy comment and gives a message |
-| show | `**` | Comment | Find and show comment |
-| comment_params | `**` | Hash | Require params of comment |
+| new | `**` | Comment | Initialize comment | n/a | n/a |
+| create | `**` | Comment | Create comment, ensure id of current user and relate post, topic and comment created | n/a | n/a |
+| edit | `**` | Comment | Find comment that user wants to edit | n/a | n/a |
+| update | `**` | Comment | Update attributes of comment that user wants to edit, in case of success gives a message otherwise returns to edit of comment and post | n/a | n/a |
+| rate_comment | `**` | Comment | Rate comment, in case of success save comment otherwise reload page | n/a | n/a |
+| destroy | `**` | String | Destroy comment and gives a message | n/a | n/a |
+| show | `**` | Comment | Find and show comment | n/a | n/a |
+| comment_params | `**` | Hash | Require params of comment | n/a | n/a |
 
 ### 2.2. Topic
 
@@ -273,18 +273,18 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| @topic | 10 | Object | A topic object | nil |
-| @topics | 27 |Objects | All topics objects | nil |
+| @topic | 10 | Object | A topic object | nil | n/a | n/a |
+| @topics | 27 |Objects | All topics objects | nil | n/a | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| new | `**` | Topic | Initialize topic |
-| create | `**` | Topic | Create topic, in case of sucess gives a mesage |
-| show | `**` | Topic | Show topic |
-| index | `**` | Topics | List of all topics |
-| topic_params | `**` | Hash | Require params of topic |
+| new | `**` | Topic | Initialize topic | n/a | n/a |
+| create | `**` | Topic | Create topic, in case of success gives a message | n/a | n/a |
+| show | `**` | Topic | Show topic | n/a | n/a |
+| index | `**` | Topics | List of all topics | n/a | n/a |
+| topic_params | `**` | Hash | Require params of topic | n/a | n/a |
 
 ### 2.3. Battle
 
@@ -292,42 +292,42 @@ This page contains the variables and methods of the project
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| @battle | 11 | Object | Battle object | nil |
-| @question | 34 | Object | Question object | nil |
-| @pending_battles | 38 | Array | Pending user battles | nil |
-| @waiting_battles | 39 | Array | Waiting user battles | nil |
-| @finished_battles | 40 | Array | Finished user battles | nil |
-| @battles | 41 | Array | Battles of a specific user | nil |
-| @users | 61 | Relation of objects | List of users ordered by wins and battle points | Empty |
-| battle | 65 | Object | A battle object | nil |
-| question_position | 67 | Integer | Position of question in array of questions | nil |
-| question | 69 | Array | Certain question | nil |
-| @answer_letter | 70 | Char | Letter answered by player in a question | nil |
-| @correct_answer | 75 | Boolean | True if players answered correctly. Otherwise, false | nil |
-| player_answers | 97 | Array | Depending on who is playing, receives answers for player 1 or 2 | nil |
-| @answers | 98 | Array | Hash of player answers and battle right answers | nil |
-| player_comparison | 99 | Array | For each question, true if the player answered it right. Otherwise, false | Empty |
-| @player_points | 102 | Integer | Number of right answered questions | 0 |
-| current_player_answers | 116 | Array | Answers of player 1 | nil |
-| adversary_answers | 117 | Array | Answers of player 2 | nil |
-| @current_player_stats | 118 | Array | Points and time of player 2 | nil |
-| @adversary_stats | 119 | Array | Points and time of player 2 | nil |
-| random_user | 133 | Object | Hash of people | nil |
+| @battle | 11 | Object | Battle object | nil | n/a | n/a |
+| @question | 34 | Object | Question object | nil | n/a | n/a |
+| @pending_battles | 38 | Array | Pending user battles | nil | n/a | n/a |
+| @waiting_battles | 39 | Array | Waiting user battles | nil | n/a | n/a |
+| @finished_battles | 40 | Array | Finished user battles | nil | n/a | n/a |
+| @battles | 41 | Array | Battles of a specific user | nil | n/a | n/a |
+| @users | 61 | Relation of objects | List of users ordered by wins and battle points | Empty | n/a | n/a |
+| battle | 65 | Object | A battle object | nil | n/a | n/a |
+| question_position | 67 | Integer | Position of question in array of questions | nil | position | 0...10 |
+| question | 69 | Array | Certain question | nil | n/a | n/a |
+| @answer_letter | 70 | Char | Letter answered by player in a question | nil | letter | n/a |
+| @correct_answer | 75 | Boolean | True if players answered correctly. Otherwise, false | nil |  |  |
+| player_answers | 97 | Array | Depending on who is playing, receives answers for player 1 or 2 | nil |  |  |
+| @answers | 98 | Array | Hash of player answers and battle right answers | nil | n/a | n/a |
+| player_comparison | 99 | Array | For each question, true if the player answered it right. Otherwise, false | Empty |  |  |
+| @player_points | 102 | Integer | Number of right answered questions | 0 | points | 0...50 |
+| current_player_answers | 116 | Array | Answers of player 1 | nil | n/a | n/a |
+| adversary_answers | 117 | Array | Answers of player 2 | nil | n/a | n/a |
+| @current_player_stats | 118 | Array | Points and time of player 2 | nil | n/a | n/a |
+| @adversary_stats | 119 | Array | Points and time of player 2 | nil | n/a | n/a |
+| random_user | 133 | Object | Hash of people | nil | n/a | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| new | `**` | Battle | Instantiate new Battle |
-| create | `**` | String | Create battle and respective questions |
-| show | `**` | Question | Show first question of the battle battle |
-| index | `**` | Relation of battles | Shows list of questions in the battle |
-| destroy | `**` | Boolean | Destroy a specific question |
-| ranking | `**` | Relation of users | List users ordered by wins and battle points |
-| answer | `**` | String or Question¹ | Search question and check if user answered it correctly |
-| finish | `**` | Number | Assigns answer of the battle to the player |
-| result | `**` | Array of answers | Process battle and show result |
-| generate_random_user | `**` | User | Generate random user for battle |
+| new | `**` | Battle | Instantiate new Battle | n/a | n/a |
+| create | `**` | String | Create battle and respective questions | n/a | n/a |
+| show | `**` | Question | Show first question of the battle battle | n/a | n/a |
+| index | `**` | Relation of battles | Shows list of questions in the battle | n/a | n/a |
+| destroy | `**` | Boolean | Destroy a specific question | n/a | n/a |
+| ranking | `**` | Relation of users | List users ordered by wins and battle points | n/a | n/a |
+| answer | `**` | String or Question¹ | Search question and check if user answered it correctly | n/a | n/a |
+| finish | `**` | Number | Assigns answer of the battle to the player | n/a | n/a |
+| result | `**` | Array of answers | Process battle and show result | n/a | n/a |
+| generate_random_user | `**` | User | Generate random user for battle | n/a | n/a |
 
 __¹ if/else statement__
 
@@ -337,25 +337,25 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| @post | 7 | Object | A new post | nil |
-| @posts | 27 | Relation of objects | All posts created | nil |
-| user | 45 | Object | A user | nil |
-| post | 50 | Object | A single post | nil |
+| @post | 7 | Object | A new post | nil | n/a | n/a |
+| @posts | 27 | Relation of objects | All posts created | nil | n/a | n/a |
+| user | 45 | Object | A user | nil | n/a | n/a |
+| post | 50 | Object | A single post | nil | n/a | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| new | `**` | Post | Instantiates new post |
-| create | `**` | String | Creates new post |
-| show | `**` | Post | Shows single post |
-| index | `**` | Relation of Posts | Show all posts |
-| edit | `**` | Post | Edit post |
-| update | `**` | String | Update post |
-| user_name | user_id: integer | User | Get user who created the post |
-| rate_post | `**` | Post | Rates a post |
-| destroy | `**` | Boolean | Destroys a post |
-| post_params | `**` | Hash | Requires parameters for Post |
+| new | `**` | Post | Instantiates new post | n/a | n/a |
+| create | `**` | String | Creates new post | n/a | n/a |
+| show | `**` | Post | Shows single post | n/a | n/a |
+| index | `**` | Relation of Posts | Show all posts | n/a | n/a |
+| edit | `**` | Post | Edit post | n/a | n/a |
+| update | `**` | String | Update post | n/a | n/a |
+| user_name | user_id: integer | User | Get user who created the post | n/a | n/a |
+| rate_post | `**` | Post | Rates a post | n/a | n/a |
+| destroy | `**` | Boolean | Destroys a post | n/a | n/a |
+| post_params | `**` | Hash | Requires parameters for Post | n/a | n/a |
 
 ### 2.5. Question
 
@@ -363,44 +363,44 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| year | 9 | Int | Year of the question |  |
-| number | 9 | Int | Number of the question |  |
-| id | 13 | Int | Question ID |  |
-| sucess | 33 | String | Success message |  |
-| alternative | 39 | Array | Alternative |  |
-| points | 58 | Array | Scored points |  |
-| area | 68 | Relation of objects | Questions’ field|  |
-| questions_file| 97 | File | Question archive |  |
-| question | 129 | String | Question |  |
-| enunciation | 129 | String | Question text |  |
-| reference | 129 | String | Question reference |  |
-| image | 129 | File | Question image |  |
-| right_answer | 129 | Char | ight alternative for the question|  |
-| letter | 129 | Char | Letter for the question alternative |  |
-| description | 129 | String | Description of the question |  |
+| year | 9 | integer | Year of the question | nil | n/a | n/a |
+| number | 9 | integer | Number of the question | nil | n/a | n/a |
+| id | 13 | integer | Question ID | nil | n/a | n/a |
+| success | 33 | String | Success message | nil | n/a | n/a |
+| alternative | 39 | Array | Alternative | nil | n/a | n/a |
+| points | 58 | Array | Scored points | nil | n/a | n/a |
+| area | 68 | Relation of objects | Questions’ field| nil | n/a | n/a |
+| questions_file| 97 | File | Question archive | nil | n/a | n/a |
+| question | 129 | String | Question | nil | n/a | n/a |
+| enunciation | 129 | String | Question text | nil | n/a | n/a |
+| reference | 129 | String | Question reference | nil | n/a | n/a |
+| image | 129 | File | Question image | nil | n/a | n/a |
+| right_answer | 129 | Char | right alternative for the question| nil | n/a | n/a |
+| letter | 129 | Char | Letter for the question alternative | nil | n/a | n/a |
+| description | 129 | String | Description of the question | nil | n/a | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| index | `**` | Question | Displays the list of all questions |
-| New | `**` | Question | Displays a new question|
-| create | `**` | Question | Creates a new question |
-| destroy | `**` | Question |Deletes a question |
-| edit | `**` | Question | Question edition made by an admin |
-| update | `**` | Question | Enables the update of a question |
-| show | `**` | Question | Displays a question |
-| answer | `**` | Question | Displays the page of the question answer |
-| category | `**` | Question | Lists the questions’ categories |
-| nature | `**` | Question | Lists nature-related question|
-| humans | `**` | Question | Lists human-related questions |
-| languages | `**` | Question | Lists language-related questions |
-| math | `**` | Question | Lists math-related questions |
-| recommened | `**` | Question | Lists the recommended questions |
-| upload_questions | `**` | Question | Enables the upload of questions |
-| upload_candidates_data | `**` | Question |Enables the upload of candidate date|
-| next_question | `**` | Question | Summons the next question |
-| question_params | `**` | Question | Enables certain parameters to save questions |
+| index | `**` | Question | Displays the list of all questions | n/a | n/a |
+| New | `**` | Question | Displays a new question| n/a | n/a |
+| create | `**` | Question | Creates a new question | n/a | n/a |
+| destroy | `**` | Question |Deletes a question | n/a | n/a |
+| edit | `**` | Question | Question edition made by an admin | n/a | n/a |
+| update | `**` | Question | Enables the update of a question | n/a | n/a |
+| show | `**` | Question | Displays a question | n/a | n/a |
+| answer | `**` | Question | Displays the page of the question answer | n/a | n/a |
+| category | `**` | Question | Lists the questions’ categories | n/a | n/a |
+| nature | `**` | Question | Lists nature-related question| n/a | n/a |
+| humans | `**` | Question | Lists human-related questions | n/a | n/a |
+| languages | `**` | Question | Lists language-related questions | n/a | n/a |
+| math | `**` | Question | Lists math-related questions | n/a | n/a |
+| recommened | `**` | Question | Lists the recommended questions | n/a | n/a |
+| upload_questions | `**` | Question | Enables the upload of questions | n/a | n/a |
+| upload_candidates_data | `**` | Question |Enables the upload of candidate date| n/a | n/a |
+| next_question | `**` | Question | Summons the next question | n/a | n/a |
+| question_params | `**` | Question | Enables certain parameters to save questions | n/a | n/a |
 
 ### 2.6. Exams
 
@@ -408,17 +408,17 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| questions | 14 | String | Receives a question array |  |
+| questions | 14 | String | Receives a question array | empty array | n/a | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| select_exam | `**` | Selects an exam | Redirects to a page for the selection of an exam |
-| exams_statistics | `**` | Shows an exam’s statistics | Redirects to a page containing an exam’s statistics|
-| answer_exam | `**` | Shows exam’s answer | Redirects to a page to answer an exam |
-| exam_result | `**` | Exam result | Redirects to a page with the result of an exam |
-| cancel_exam | `**` | Nullifies an exam | Redirects to a page for exam nullification |
+| select_exam | `**` | Selects an exam | Redirects to a page for the selection of an exam | n/a | n/a |
+| exams_statistics | `**` | Shows an exam’s statistics | Redirects to a page containing an exam’s statistics| n/a | n/a |
+| answer_exam | `**` | Shows exam’s answer | Redirects to a page to answer an exam | n/a | n/a |
+| exam_result | `**` | Exam result | Redirects to a page with the result of an exam | n/a | n/a |
+| cancel_exam | `**` | Nullifies an exam | Redirects to a page for exam nullification | n/a | n/a |
 
 ### 2.7. Notification
 
@@ -426,14 +426,14 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
-| notifications | 4 | Object | A user’s notifications and unread notifications | -- |
+| notifications | 4 | Object | A user’s notifications and unread notifications | nil | n/a | n/a |
 
 * __Methods__
 
 | Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
-| Index | `**` | Relation of Notifications | Returns a user’s notifications |
-| Read | `**` | Updates attributes | Updates unread notifications after user reads them |
+| Index | `**` | Relation of Notifications | Returns a user’s notifications | n/a | n/a |
+| Read | `**` | Updates attributes | Updates unread notifications after user reads them | n/a | n/a |
 
 ### 2.8. Medal
 
@@ -441,13 +441,13 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|  ------------ | ------ |
-| missing_medals | 7 | Object | Medals a user doesn’t have | -- |
+| missing_medals | 7 | Object | Medals a user doesn’t have | -- | nil | n/a |
 
 * __Methods__
 
 | Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
-| index | `**` | Relation of Medals | Returns all medals a user does not have |
+| index | `**` | Relation of Medals | Returns all medals a user does not have | n/a | n/a |
 
 ### 2.9. User
 
@@ -455,24 +455,24 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|  ------------ | ------ |
-| home_page | 7 | Boolean | True | -- |
-| user | 8 | Object | A user | -- |
-| users | 53 | Object | All system users | -- |
+| home_page | 7 | Boolean | True | -- | n/a | n/a |
+| user | 8 | Object | A user | -- | n/a | n/a |
+| users | 53 | Object | All system users | -- | n/a | n/a |
 
 * __Methods__
 
 | Name        | Arguments         | Return Type  | Description | Measure Unit | Limits |
 |:-------------:|:-------------:|:-------------:|:-------------:| ------------ | ------ |
-| new | `**` | User | Creates a User |
-| edit | `**` | User | Find a user |
-| destroy | `**` | String | Destroy user and gives a message |
-| show | `**` | User | Find a user and show it |
-| create | `**` | User | Creates a new user with specified params |
-| update | `**` | User | Changes info about user and returns User changed |
-| index | `**` | Users | A list of all Users in the system |
-| ranking | `**` | Users | A list of all users by ranking |
-| delete_profile_image | `**` | String | Deletes a profile image and gives message |
-| user_params | `**` | Hash | Gives a info hash about a user | 
+| new | `**` | User | Creates a User | n/a | n/a |
+| edit | `**` | User | Find a user | n/a | n/a |
+| destroy | `**` | String | Destroy user and gives a message | n/a | n/a |
+| show | `**` | User | Find a user and show it | n/a | n/a |
+| create | `**` | User | Creates a new user with specified params | n/a | n/a |
+| update | `**` | User | Changes info about user and returns User changed | n/a | n/a |
+| index | `**` | Users | A list of all Users in the system | n/a | n/a |
+| ranking | `**` | Users | A list of all users by ranking | n/a | n/a |
+| delete_profile_image | `**` | String | Deletes a profile image and gives message | n/a | n/a |
+| user_params | `**` | Hash | Gives a info hash about a user | n/a | n/a |
 
 ### 2.10. Session
 
@@ -480,15 +480,15 @@ __¹ if/else statement__
 
 | Name | Line | Type | Receives | Default Value | Measure Unit | Limits |
 | ---- | ---- | ---- | -------- | ------------- | ------------ | ------ |
-| user | 7 | Object | Receives a User | nil |
+| user | 7 | Object | Receives a User | nil | n/a | n/a |
 
 * __Methods__
 
 | Name | Arguments | Return type | Description | Measure Unit | Limits |
 | ---- | :-------: | ---- | ----------- | ------------ | ------ |
-| new | `**` | `**` | Set home_page as true. |
-| create | `**` |  String | Verify informations of user to log in. |
-| destroy| `**` | log_out or login_path | Log out. |
+| new | `**` | `**` | Set home_page as true. | n/a | n/a |
+| create | `**` |  String | Verify informations of user to log in. | n/a | n/a |
+| destroy| `**` | log_out or login_path | Log out. | n/a | n/a |
 
 ## 3. Helpers
 
